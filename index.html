@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<!--
+  بسم الله الرحمن الرحيم
+  Bismillah ir-Rahman ir-Rahim
+  In the name of Allah, the Most Gracious, the Most Merciful.
+
+  FleetPilot: Turo Host Growth Suite
+  Developed by Zaid Adib Ansari
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Zaid Adib Ansari">
+<title>FleetPilot — Turo Host Growth Suite</title>
+<meta name="description" content="Pricing guide, profit tracker, car deal analyzer, growth plan and promotion toolkit for Turo hosts.">
+<style>
+:root{
+  /* Creed-to-Commerce™ palette: deep green, gold, warm cream */
+  --bg:#f7f2e6; --card:#fffdf8; --ink:#1c2a23; --muted:#5f6b63; --line:#e6dcc6;
+  --gold:#c9a227; --gold-light:#e3c766; --accent:#94700f; --accent-soft:#f6edd2;
+  --green:#2e7d4f; --green-soft:#e1f1e6;
+  --amber:#a86a12; --amber-soft:#fbf0d9; --red:#b03a2e; --red-soft:#f8e1dd;
+  --navy:#0e3b2e; --navy-deep:#0a2a21; --radius:14px; --shadow:0 1px 2px rgba(14,59,46,.06),0 4px 16px rgba(14,59,46,.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;font-size:15px}
+a{color:var(--accent)}
+header.top{background:linear-gradient(135deg,var(--navy-deep),var(--navy) 60%,#14523f);color:#fff;padding:18px 24px 0;border-bottom:3px solid var(--gold)}
+.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap;max-width:1200px;margin:0 auto}
+.logo{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--navy-deep);box-shadow:0 0 0 2px rgba(227,199,102,.35);display:grid;place-items:center;font-weight:900;font-size:20px;letter-spacing:-1px}
+.brand h1{font-family:"Amiri",Georgia,serif;font-size:26px;margin:0;line-height:1.1;color:#fff}
+.brand .sub{font-size:13px;color:var(--gold-light)}
+.brand .spacer{flex:1}
+.pill{font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(227,199,102,.14);color:#f3e6bd;border:1px solid rgba(227,199,102,.35)}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;max-width:1200px;margin:14px auto 0;scrollbar-width:none}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs button{background:none;border:0;color:#c8d6cd;padding:11px 16px;font:inherit;font-weight:600;cursor:pointer;border-radius:10px 10px 0 0;white-space:nowrap}
+nav.tabs button:hover{color:var(--gold-light)}
+nav.tabs button.active{background:var(--bg);color:var(--navy);box-shadow:inset 0 3px 0 var(--gold)}
+main{max-width:1200px;margin:0 auto;padding:24px}
+section.view{display:none}
+section.view.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+h2{font-family:"Amiri",Georgia,serif;font-size:32px;line-height:1.15;margin:0 0 6px;color:var(--navy)}
+h3{font-size:17px;margin:0 0 10px;color:var(--navy)}
+.lead{color:var(--muted);margin:0 0 20px;max-width:780px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr} main{padding:16px}}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.kpi .label{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+.kpi .value{color:var(--navy);font-size:28px;font-weight:800;letter-spacing:-.6px;margin-top:4px;font-variant-numeric:tabular-nums}
+.kpi .note{font-size:13px;color:var(--muted)}
+.mt{margin-top:16px}.mt2{margin-top:24px}
+label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:4px}
+input,select,textarea{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:transparent}
+textarea{min-height:90px;resize:vertical}
+.field{margin-bottom:12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:10px;border:1px solid var(--navy);background:var(--navy);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{filter:brightness(1.15)}
+.btn.accent{background:var(--gold);border-color:var(--gold);color:var(--navy-deep)}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.small{padding:5px 10px;font-size:13px}
+.btn.danger{background:#fff;color:var(--red);border-color:var(--red-soft)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.table-wrap{overflow-x:auto}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700}
+.b-green{background:var(--green-soft);color:var(--green)}
+.b-amber{background:var(--amber-soft);color:var(--amber)}
+.b-red{background:var(--red-soft);color:var(--red)}
+.b-navy{background:#e3ece6;color:var(--navy)}
+.callout{border-left:4px solid var(--gold);background:var(--accent-soft);padding:12px 14px;border-radius:0 10px 10px 0;font-size:14px}
+.callout.green{border-color:var(--green);background:var(--green-soft)}
+.big-rate{font-family:"Amiri",Georgia,serif;font-size:50px;font-weight:900;letter-spacing:-1.5px;color:var(--accent);font-variant-numeric:tabular-nums}
+.range{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+.bar{height:10px;background:var(--line);border-radius:999px;overflow:hidden;margin:6px 0}
+.bar > span{display:block;height:100%;background:linear-gradient(90deg,var(--navy),var(--gold))}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+ul.clean{padding-left:18px;margin:6px 0}
+ul.clean li{margin:4px 0}
+.phase{position:relative;padding-left:22px}
+.phase:before{content:"";position:absolute;left:6px;top:6px;bottom:-16px;width:2px;background:var(--line)}
+.phase:last-child:before{display:none}
+.phase .dot{position:absolute;left:0;top:4px;width:14px;height:14px;border-radius:50%;background:var(--gold);border:3px solid #fff;box-shadow:0 0 0 1px var(--gold)}
+.check{display:flex;gap:8px;align-items:flex-start;padding:5px 0;font-size:14px;cursor:pointer}
+.check input{width:auto;margin-top:3px}
+.check.done span{text-decoration:line-through;color:var(--muted)}
+.progress{font-size:12px;font-weight:700;color:var(--green)}
+.out{white-space:pre-wrap;background:#fbf7ec;border:1px dashed var(--line);border-radius:10px;padding:12px;font-size:14px;min-height:60px}
+.chart svg{width:100%;height:auto;display:block}
+.verdict{font-size:22px;font-weight:900}
+.month-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+@media(max-width:620px){.month-grid{grid-template-columns:repeat(3,1fr)}}
+.month-grid .m{background:#fbf7ec;border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}
+.month-grid .m b{display:block;font-size:12px;color:var(--muted)}
+.month-grid .m input{text-align:center;padding:4px;margin:4px 0}
+.month-grid .m .r{font-weight:800;font-variant-numeric:tabular-nums}
+.empty{text-align:center;padding:30px;color:var(--muted)}
+footer{background:var(--navy-deep);color:#c8d6cd;font-size:12px;border-top:3px solid var(--gold);margin-top:20px}
+footer .in{max-width:1200px;margin:0 auto;padding:18px 24px 26px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+footer .c2c{font-family:"Amiri",Georgia,serif;font-size:18px;color:var(--gold-light)}
+footer .credit{color:#fff}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--navy);color:var(--gold-light);border:1px solid var(--gold);padding:10px 18px;border-radius:999px;font-weight:600;transition:transform .25s;z-index:99}
+.toast.show{transform:translateX(-50%) translateY(0)}
+dialog{border:0;border-radius:var(--radius);padding:0;max-width:640px;width:94%;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(10,42,33,.55)}
+dialog .d-head{background:var(--navy);border-bottom:3px solid var(--gold)!important}
+dialog .d-head h3{color:#fff}
+dialog .d-head{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+dialog .d-body{padding:20px;max-height:70vh;overflow:auto}
+dialog .d-foot{padding:14px 20px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:8px}
+@font-face{font-family:"Amiri";src:url("fonts/amiri-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2190-2199}
+@font-face{font-family:"Amiri";src:url("fonts/amiri-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2190-2199}
+@font-face{font-family:"Amiri";src:url("fonts/amiri-arabic-700-normal.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:"Amiri";src:url("fonts/amiri-arabic-400-normal.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+.bismillah{background:var(--navy-deep);color:var(--gold-light);text-align:center;padding:10px 12px 8px;line-height:1.3}
+.bismillah .ar{font-weight:700;font-family:"Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic","Geeza Pro","Arabic Typesetting",serif;font-size:24px;direction:rtl;line-height:1.9;margin-bottom:2px}
+.bismillah .tr{font-size:12px;color:#c8d6cd;letter-spacing:.02em}
+.sample-banner{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--amber-soft);border:1px solid #f1d9a6;color:#6b4a0f;border-radius:12px;padding:10px 14px;margin-bottom:16px;font-size:14px}
+.avail{display:grid;gap:2px;font-size:11px;min-width:760px}
+.avail .cn{font-weight:700;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:8px;align-self:center}
+.avail .dh{text-align:center;color:var(--muted)}
+.avail .dh.we{color:var(--accent);font-weight:700}
+.avail .cell{height:24px;border-radius:4px;background:#efe8d6}
+.avail .cell.planned{background:var(--gold-light)}
+.avail .cell.active{background:var(--navy)}
+.avail .cell.completed{background:#9fcfae}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+.feed div{padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}
+.feed time{color:var(--muted);font-size:12px;margin-right:6px}
+.credit{font-weight:700;color:var(--ink)}
+@media print{.bismillah{display:block!important;background:#fff;color:#000}header.top,nav,.btn,footer{display:none!important}section.view{display:block!important;page-break-after:always}body{background:#fff}.card{box-shadow:none}}
+</style>
+</head>
+<body>
+
+<div class="bismillah" role="note" aria-label="Bismillah ir-Rahman ir-Rahim: In the name of Allah, the Most Gracious, the Most Merciful">
+  <div class="ar" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+  <div class="tr">Bismillah ir-Rahman ir-Rahim · In the name of Allah, the Most Gracious, the Most Merciful</div>
+</div>
+
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">FP</div>
+    <div>
+      <h1 id="brandName">FleetPilot</h1>
+      <div class="sub" id="brandSub">Turo Host Growth Suite</div>
+    </div>
+    <div class="spacer"></div>
+    <span class="pill" id="brandCity">Set your city in Settings</span>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button data-view="dashboard" class="active">Dashboard</button>
+    <button data-view="fleet">Fleet</button>
+    <button data-view="rentals">Rentals</button>
+    <button data-view="pricing">Pricing Guide</button>
+    <button data-view="deal">Deal Analyzer</button>
+    <button data-view="growth">Growth Plan</button>
+    <button data-view="promote">Promote</button>
+    <button data-view="reports">Reports</button>
+    <button data-view="settings">Settings</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ DASHBOARD ============ -->
+<section class="view active" id="view-dashboard">
+  <div id="sampleBanner"></div>
+  <h2>Fleet dashboard</h2>
+  <p class="lead">A monthly view of what each car earns after the Turo host share and your costs. Update your cars in the <b>Fleet</b> tab, and these numbers follow.</p>
+  <h3 class="small muted" style="text-transform:uppercase;letter-spacing:.06em">Expected per month (from your fleet setup)</h3>
+  <div class="grid g4" id="kpis"></div>
+  <h3 class="small muted mt2" style="text-transform:uppercase;letter-spacing:.06em" id="actualTitle">This month so far (from your rental log)</h3>
+  <div class="grid g4" id="actualKpis"></div>
+  <div class="grid g2 mt">
+    <div class="card">
+      <h3>Car-by-car scorecard</h3>
+      <div class="table-wrap"><table id="scoreTable"></table></div>
+    </div>
+    <div class="card">
+      <h3>Next best moves</h3>
+      <div id="nextMoves"></div>
+    </div>
+  </div>
+  <div class="card mt">
+    <h3>Turo earnings plans (US hosts)</h3>
+    <p class="small muted">Your host share is the percentage of the trip price you keep. Damage responsibility is what you pay per incident before Turo's reimbursement starts. Check Turo's help center for any updates before you choose.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Plan</th><th class="num">Host share</th><th class="num">Damage responsibility</th><th>Best for</th></tr></thead>
+      <tbody>
+        <tr><td><b>More peace of mind</b></td><td class="num">70%</td><td class="num">$250</td><td>New hosts with little cash for repairs, or higher-value cars</td></tr>
+        <tr><td><b>Balanced</b></td><td class="num">80%</td><td class="num">$1,500</td><td>Hosts with some cash set aside for repairs</td></tr>
+        <tr><td><b>More earnings</b></td><td class="num">90%</td><td class="num">$2,750</td><td>Established hosts with a repair fund and low claim rates</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- ============ FLEET ============ -->
+<section class="view" id="view-fleet">
+  <div class="row" style="justify-content:space-between">
+    <div>
+      <h2>Fleet manager</h2>
+      <p class="lead">Add every car with its real monthly numbers. All data is saved in this browser only. Use Settings to export a backup.</p>
+    </div>
+    <button class="btn accent" id="addCarBtn">+ Add a car</button>
+  </div>
+  <div class="card">
+    <div class="table-wrap"><table id="fleetTable"></table></div>
+  </div>
+</section>
+
+<!-- ============ RENTALS ============ -->
+<section class="view" id="view-rentals">
+  <div class="row" style="justify-content:space-between">
+    <div>
+      <h2>Rental plans and activity</h2>
+      <p class="lead">Log every booking from the moment it's confirmed. Move each one from <b>Planned</b> to <b>Active</b> to <b>Completed</b>, and record expenses as they happen. The dashboard and reports use these records.</p>
+    </div>
+    <div class="row">
+      <button class="btn ghost" id="addExpBtn">+ Log expense</button>
+      <button class="btn accent" id="addRentBtn">+ New rental</button>
+    </div>
+  </div>
+  <div class="grid g4" id="rentKpis"></div>
+
+  <div class="card mt">
+    <h3>Booking calendar: next 30 days</h3>
+    <div class="table-wrap"><div class="avail" id="availGrid"></div></div>
+    <div class="legend"><span><i style="background:var(--gold-light)"></i>Planned</span><span><i style="background:var(--navy)"></i>Active</span><span><i style="background:#9fcfae"></i>Completed</span><span><i style="background:#efe8d6"></i>Open</span></div>
+  </div>
+
+  <div class="card mt">
+    <div class="row" style="justify-content:space-between;margin-bottom:10px">
+      <h3 style="margin:0">Rental log</h3>
+      <div class="row">
+        <select id="fStatus" style="width:auto"><option value="">All statuses</option><option value="planned">Planned</option><option value="active">Active</option><option value="completed">Completed</option><option value="cancelled">Cancelled</option></select>
+        <select id="fCar" style="width:auto"></select>
+        <input type="month" id="fMonth" style="width:auto" aria-label="Filter by month">
+      </div>
+    </div>
+    <div class="table-wrap"><table id="rentTable"></table></div>
+  </div>
+
+  <div class="grid g2 mt">
+    <div class="card">
+      <h3>Expenses</h3>
+      <div class="table-wrap"><table id="expTable"></table></div>
+    </div>
+    <div class="card">
+      <h3>Activity history</h3>
+      <div class="feed" id="feed"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="view" id="view-pricing">
+  <h2>Pricing guide</h2>
+  <p class="lead">Start with a daily rate that fits your market, then check it against your break-even point. Turo's dynamic pricing is a good baseline. Use this guide to set the floor and ceiling around it, and to plan pricing for busy seasons, weekends and longer trips.</p>
+
+  <div class="grid g2">
+    <div class="card">
+      <h3>1 · Suggested daily rate</h3>
+      <div class="grid g2">
+        <div class="field"><label for="pSeg">Vehicle segment</label>
+          <select id="pSeg"></select></div>
+        <div class="field"><label for="pValue">Current market value ($)</label>
+          <input id="pValue" type="number" value="24000" min="0"></div>
+        <div class="field"><label for="pMarket">Market type</label>
+          <select id="pMarket">
+            <option value="0.9">Small town / low demand</option>
+            <option value="1" selected>Mid-size city</option>
+            <option value="1.12">Major metro</option>
+            <option value="1.2">Tourist hub / major airport</option>
+          </select></div>
+        <div class="field"><label for="pAge">Model year</label>
+          <input id="pAge" type="number" value="2022" min="1990" max="2030"></div>
+      </div>
+      <div class="field"><label for="pComp">Average daily price of 3–5 similar cars nearby on Turo (optional)</label>
+        <input id="pComp" type="number" placeholder="e.g. 62"></div>
+      <div class="mt">
+        <div class="small muted">Target base rate</div>
+        <div class="big-rate" id="pRate">$0</div>
+        <div class="bar"><span id="pBar"></span></div>
+        <div class="range"><span id="pLow">Floor</span><span id="pHigh">Ceiling</span></div>
+        <p class="small muted" id="pNote"></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>2 · Break-even check</h3>
+      <div class="grid g2">
+        <div class="field"><label for="bFixed">Fixed costs / month ($)</label>
+          <input id="bFixed" type="number" value="520"><div class="small muted">Payment, insurance, tracker, parking</div></div>
+        <div class="field"><label for="bDays">Expected booked days / month</label>
+          <input id="bDays" type="number" value="16"></div>
+        <div class="field"><label for="bTrips">Trips / month</label>
+          <input id="bTrips" type="number" value="5"></div>
+        <div class="field"><label for="bPerTrip">Cost per trip ($)</label>
+          <input id="bPerTrip" type="number" value="25"><div class="small muted">Cleaning, gas top-up, wear</div></div>
+        <div class="field"><label for="bPlan">Earnings plan</label>
+          <select id="bPlan"><option value="70">70% · Peace of mind</option><option value="80" selected>80% · Balanced</option><option value="90">90% · More earnings</option></select></div>
+        <div class="field"><label for="bMargin">Target profit margin</label>
+          <select id="bMargin"><option value="1.2">20%</option><option value="1.3" selected>30%</option><option value="1.4">40%</option></select></div>
+      </div>
+      <div class="grid g2 mt">
+        <div class="kpi"><div class="label">Break-even rate</div><div class="value" id="bBE">$0</div></div>
+        <div class="kpi"><div class="label">Minimum smart rate</div><div class="value" id="bMin" style="color:var(--green)">$0</div></div>
+      </div>
+      <div class="callout mt" id="bVerdict"></div>
+    </div>
+  </div>
+
+  <div class="card mt">
+    <h3>3 · Price ladder</h3>
+    <p class="small muted">Built from your target base rate. Set these as custom prices and discounts in your Turo calendar.</p>
+    <div class="table-wrap"><table id="ladder"></table></div>
+  </div>
+
+  <div class="card mt">
+    <h3>4 · Seasonal calendar</h3>
+    <p class="small muted">Adjust the multiplier for each month to match your local demand (tourism, snowbirds, school holidays, big events). The suggested rate for each month updates as you type.</p>
+    <div class="month-grid" id="seasonGrid"></div>
+  </div>
+
+  <div class="grid g2 mt">
+    <div class="card">
+      <h3>5 · Which earnings plan pays more?</h3>
+      <p class="small muted">Compares expected yearly earnings after typical damage costs.</p>
+      <div class="grid g2">
+        <div class="field"><label for="ePrice">Monthly trip revenue ($)</label><input id="ePrice" type="number" value="1100"></div>
+        <div class="field"><label for="eInc">Damage incidents / year</label><input id="eInc" type="number" value="1" step="0.5"></div>
+      </div>
+      <div class="table-wrap"><table id="planTable"></table></div>
+    </div>
+    <div class="card">
+      <h3>6 · Extras and fees guide</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Extra</th><th>Starting range</th><th>Tip</th></tr></thead>
+        <tbody>
+          <tr><td>Unlimited miles</td><td>$15–$30/day</td><td>One of the most-bought extras. Offer it on cars that hold up well over long distances.</td></tr>
+          <tr><td>Prepaid refuel / recharge</td><td>Tank cost + $10</td><td>Saves guests time and avoids refuel disputes at return.</td></tr>
+          <tr><td>Airport delivery</td><td>$35–$90 flat</td><td>Price to cover parking, transport back and your time.</td></tr>
+          <tr><td>Custom delivery</td><td>$1.50–$3/mile</td><td>Set a free radius for 7+ day trips.</td></tr>
+          <tr><td>Child seat</td><td>$10–$15/day</td><td>Families book longer trips, so it pays to have one.</td></tr>
+          <tr><td>Post-trip cleaning</td><td>$25–$50</td><td>Makes guests think twice about returning the car dirty.</td></tr>
+          <tr><td>Beach / camping kit</td><td>$15–$40/trip</td><td>Works well in tourist and outdoor markets.</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+
+  <div class="card mt">
+    <h3>Pricing playbook</h3>
+    <div class="grid g3">
+      <div><b>Weekly review</b><ul class="clean small">
+        <li>Every Monday, check the next 60 days on your calendar.</li>
+        <li>Open dates less than 7 days away: lower the price 5–10%.</li>
+        <li>Dates more than 30 days out that are already booked: raise prices on the dates around them.</li></ul></div>
+      <div><b>Events and holidays</b><ul class="clean small">
+        <li>List local concerts, games, conventions and school breaks.</li>
+        <li>Raise prices 30–60% for those dates, 60–90 days in advance.</li>
+        <li>Set a 3-day minimum on holiday weekends.</li></ul></div>
+      <div><b>Longer trips</b><ul class="clean small">
+        <li>Weekly and monthly discounts fill your calendar and cut turnover costs.</li>
+        <li>Monthly trips work best on cars booked less than half the month.</li>
+        <li>Compare your monthly price with local short-term lease rates.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEAL ANALYZER ============ -->
+<section class="view" id="view-deal">
+  <h2>Car deal analyzer</h2>
+  <p class="lead">Test a car before you buy it. Enter the deal, and the analyzer shows monthly profit, how long it takes to earn back your cash, and whether the car meets the buying rules.</p>
+  <div class="grid g2">
+    <div class="card">
+      <h3>The deal</h3>
+      <div class="grid g2">
+        <div class="field"><label for="dName">Car</label><input id="dName" value="2021 Hyundai Elantra"></div>
+        <div class="field"><label for="dSeg">Segment</label><select id="dSeg"></select></div>
+        <div class="field"><label for="dPrice">Purchase price ($)</label><input id="dPrice" type="number" value="17500"></div>
+        <div class="field"><label for="dDown">Down payment ($)</label><input id="dDown" type="number" value="3500"></div>
+        <div class="field"><label for="dApr">Loan APR (%)</label><input id="dApr" type="number" value="8.9" step="0.1"></div>
+        <div class="field"><label for="dTerm">Loan term (months)</label><input id="dTerm" type="number" value="48"></div>
+        <div class="field"><label for="dSetup">Setup costs ($)</label><input id="dSetup" type="number" value="1200"><div class="small muted">Tax, title, tracker, detailing, photos</div></div>
+        <div class="field"><label for="dIns">Insurance / month ($)</label><input id="dIns" type="number" value="150"></div>
+        <div class="field"><label for="dRate">Expected daily rate ($)</label><input id="dRate" type="number" value="52"></div>
+        <div class="field"><label for="dDays">Booked days / month</label><input id="dDays" type="number" value="17"></div>
+        <div class="field"><label for="dPlan">Earnings plan</label><select id="dPlan"><option value="70">70%</option><option value="80" selected>80%</option><option value="90">90%</option></select></div>
+        <div class="field"><label for="dOps">Other costs / month ($)</label><input id="dOps" type="number" value="160"><div class="small muted">Cleaning, maintenance, tires, tracker</div></div>
+      </div>
+      <button class="btn ghost small" id="dToFleet">Add this car to my fleet</button>
+    </div>
+    <div class="card">
+      <h3>Verdict</h3>
+      <div class="verdict" id="dVerdict">—</div>
+      <p class="small muted" id="dWhy"></p>
+      <div class="grid g2 mt" id="dKpis"></div>
+      <h3 class="mt2">Buying rules</h3>
+      <div id="dRules"></div>
+    </div>
+  </div>
+  <div class="card mt">
+    <h3>Where to find good cars</h3>
+    <div class="grid g3 small">
+      <div><b>Former rental fleet cars</b><br>Rental companies sell 1–3 year old cars with service records. These are often popular economy models that guests already know.</div>
+      <div><b>Private sellers</b><br>Often the best price. Get a pre-purchase inspection and a vehicle history report every time.</div>
+      <div><b>Online retailers and credit-union buying services</b><br>Fixed prices, and the financing is easy to compare.</div>
+      <div><b>Dealer auctions (through a licensed partner)</b><br>Lowest prices, but higher risk. Use a broker or dealer friend, and budget for reconditioning.</div>
+      <div><b>Under-used cars from people you know</b><br>Offer to co-host or manage their car for a share of the earnings. You grow without buying anything.</div>
+      <div><b>End-of-lease buyouts</b><br>Low-mileage cars with known history. Check the buyout price against market value.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GROWTH ============ -->
+<section class="view" id="view-growth">
+  <h2>Growth plan: adding more cars</h2>
+  <p class="lead">Plan how profits from today's cars pay for the next ones. Set how much profit to reinvest, and the model shows when each new car can be bought.</p>
+  <div class="grid g2">
+    <div class="card">
+      <h3>Growth model</h3>
+      <div class="grid g2">
+        <div class="field"><label for="gCars">Cars today</label><input id="gCars" type="number" value="2"></div>
+        <div class="field"><label for="gNet">Net profit per car / month ($)</label><input id="gNet" type="number" value="350"></div>
+        <div class="field"><label for="gCash">Cash set aside today ($)</label><input id="gCash" type="number" value="2000"></div>
+        <div class="field"><label for="gReinvest">Share of profit reinvested (%)</label><input id="gReinvest" type="number" value="70"></div>
+        <div class="field"><label for="gCost">Cash needed per new car ($)</label><input id="gCost" type="number" value="5000"><div class="small muted">Down payment plus setup costs</div></div>
+        <div class="field"><label for="gTarget">Target fleet size</label><input id="gTarget" type="number" value="10"></div>
+        <div class="field"><label for="gMonths">Plan length (months)</label><input id="gMonths" type="number" value="36"></div>
+        <div class="field"><label for="gCohost">Co-hosted cars added / year</label><input id="gCohost" type="number" value="2"><div class="small muted">Cars you manage for other owners, no purchase needed</div></div>
+        <div class="field"><label for="gCoNet">Your profit per co-hosted car / month ($)</label><input id="gCoNet" type="number" value="150"></div>
+      </div>
+      <button class="btn ghost small" id="gFromFleet">Use my fleet numbers</button>
+    </div>
+    <div class="card">
+      <h3>Results</h3>
+      <div class="grid g2" id="gKpis"></div>
+      <div class="chart mt" id="gChart" role="img" aria-label="Fleet size over time"></div>
+      <div class="chart mt" id="gChart2" role="img" aria-label="Monthly profit over time"></div>
+    </div>
+  </div>
+  <div class="card mt">
+    <h3>Car-buying timeline</h3>
+    <div class="table-wrap"><table id="gTimeline"></table></div>
+  </div>
+
+  <div class="card mt">
+    <div class="row" style="justify-content:space-between"><h3 style="margin:0">Growth roadmap</h3><span class="progress" id="roadProg"></span></div>
+    <p class="small muted">Tick items off as they're done. Progress is saved in this browser.</p>
+    <div id="roadmap" class="mt"></div>
+  </div>
+
+  <div class="card mt">
+    <h3>Ways to pay for more cars</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Option</th><th>Best stage</th><th>Pros</th><th>Watch out for</th></tr></thead>
+      <tbody>
+        <tr><td><b>Reinvested profits</b></td><td>All stages</td><td>No debt, safest growth</td><td>Slower; keep a repair fund separate</td></tr>
+        <tr><td><b>Credit union auto loan</b></td><td>Cars 2–6</td><td>Low rates, easy to get</td><td>Make sure the lender allows the car to be used for car sharing</td></tr>
+        <tr><td><b>Business line of credit</b></td><td>Cars 6+</td><td>Flexible, builds business credit</td><td>Usually needs 1–2 years of business tax returns</td></tr>
+        <tr><td><b>Co-hosting other people's cars</b></td><td>Any stage</td><td>Grows with no purchase needed</td><td>Use a written agreement that splits costs and damage clearly</td></tr>
+        <tr><td><b>Equipment / fleet financing</b></td><td>10+ cars</td><td>Can buy several cars at once</td><td>Higher rates, personal guarantees</td></tr>
+        <tr><td><b>Investor or partner</b></td><td>10+ cars</td><td>Large amounts of capital</td><td>Put ownership split and exit terms in writing</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small muted mt">Before you grow, check that your personal auto policy and loan contract allow car sharing. Ask a CPA about forming an LLC and about depreciation.</p>
+  </div>
+</section>
+
+<!-- ============ PROMOTE ============ -->
+<section class="view" id="view-promote">
+  <h2>Promotion toolkit</h2>
+  <p class="lead">Ready-to-copy listing text, social posts and guest messages built from your cars. Promote the Turo listing link and host profile. Turo's rules do not allow hosts to move guests met on Turo to off-platform bookings.</p>
+  <div class="grid g2">
+    <div class="card">
+      <h3>Content generator</h3>
+      <div class="field"><label for="mCar">Car</label><select id="mCar"></select></div>
+      <div class="field"><label for="mFeat">Key features (separate with commas)</label><input id="mFeat" value="Apple CarPlay, backup camera, 35+ MPG, spotless interior"></div>
+      <div class="grid g2">
+        <div class="field"><label for="mAud">Main audience</label>
+          <select id="mAud"><option value="travel">Air travelers</option><option value="local">Locals and car repairs</option><option value="biz">Business travelers</option><option value="family">Families</option><option value="adventure">Road trips and adventure</option></select></div>
+        <div class="field"><label for="mLink">Turo listing or host link</label><input id="mLink" placeholder="https://turo.com/..."></div>
+      </div>
+      <div class="row">
+        <button class="btn accent" id="mGen">Generate</button>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Listing optimization checklist</h3>
+      <div id="listCheck"></div>
+    </div>
+  </div>
+  <div class="grid g2 mt" id="mOutputs"></div>
+
+  <div class="card mt">
+    <h3>12-week promotion calendar</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Weeks</th><th>Focus</th><th>Actions</th></tr></thead>
+      <tbody>
+        <tr><td>1–2</td><td><b>Fix the basics</b></td><td>New photos for every car (at least 10 each), rewritten descriptions, instant book on, delivery options set.</td></tr>
+        <tr><td>3–4</td><td><b>Build the brand</b></td><td>Instagram and TikTok accounts, a branded profile photo, a Google Business Profile if your area allows it, and a link-in-bio page with every listing.</td></tr>
+        <tr><td>5–6</td><td><b>Collect reviews</b></td><td>Send a thank-you message and review request after every trip. Answer every review within 24 hours.</td></tr>
+        <tr><td>7–8</td><td><b>Local partners</b></td><td>Repair shops, body shops, hotels without shuttles, wedding planners and realtors who help people relocate. Hand out cards with your Turo link.</td></tr>
+        <tr><td>9–10</td><td><b>Video content</b></td><td>Car walk-around videos, "what guests get" reels, and airport handoff clips. Post 3 times a week.</td></tr>
+        <tr><td>11–12</td><td><b>Review and improve</b></td><td>Compare bookings, utilization and reviews with week 1. Keep doing what booked and drop what didn't.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- ============ REPORTS ============ -->
+<section class="view" id="view-reports">
+  <h2>PDF reports</h2>
+  <p class="lead">Choose a report and a time period, then download a PDF you can share with a partner, lender, accountant or investor.</p>
+  <div class="grid g2">
+    <div class="card">
+      <h3>Build a report</h3>
+      <div class="field"><label for="rType">Report type</label>
+        <select id="rType">
+          <option value="full">Full business report (all sections)</option>
+          <option value="monthly" selected>Performance report (summary, fleet, rentals, expenses)</option>
+          <option value="rentals">Rental activity report</option>
+          <option value="expenses">Expense report</option>
+          <option value="fleet">Fleet and profit report</option>
+          <option value="pricing">Pricing guide report</option>
+          <option value="growth">Growth plan report</option>
+        </select></div>
+      <div class="field"><label>Period</label>
+        <div class="row">
+          <button class="btn ghost small" data-period="this">This month</button>
+          <button class="btn ghost small" data-period="last">Last month</button>
+          <button class="btn ghost small" data-period="qtr">This quarter</button>
+          <button class="btn ghost small" data-period="ytd">Year to date</button>
+          <button class="btn ghost small" data-period="all">All time</button>
+        </div></div>
+      <div class="grid g2">
+        <div class="field"><label for="rFrom">From</label><input type="date" id="rFrom"></div>
+        <div class="field"><label for="rTo">To</label><input type="date" id="rTo"></div>
+      </div>
+      <div class="field"><label for="rNote">Note for the cover page (optional)</label><textarea id="rNote" placeholder="e.g. Prepared for our quarterly partner meeting."></textarea></div>
+      <button class="btn accent" id="rGo">⬇ Download PDF report</button>
+      <p class="small muted" id="rMsg"></p>
+    </div>
+    <div class="card">
+      <h3>Period at a glance</h3>
+      <div class="grid g2" id="rPreview"></div>
+      <p class="small muted mt">Rentals are counted in the period when their start date falls within it. Expenses are counted by their date.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SETTINGS ============ -->
+<section class="view" id="view-settings">
+  <h2>Settings and data</h2>
+  <p class="lead">Brand the app for the business and keep a backup of the data.</p>
+  <div class="grid g2">
+    <div class="card">
+      <h3>Business details</h3>
+      <div class="field"><label for="sName">Business name</label><input id="sName"></div>
+      <div class="field"><label for="sTag">Tagline</label><input id="sTag"></div>
+      <div class="field"><label for="sCity">City / market</label><input id="sCity" placeholder="e.g. Atlanta, GA"></div>
+      <button class="btn" id="sSave">Save</button>
+    </div>
+    <div class="card">
+      <h3>Backup and restore</h3>
+      <p class="small muted">Data is saved only in this browser. Export a backup file regularly, and import it to move data to another device.</p>
+      <div class="row">
+        <button class="btn ghost" id="sExport">Export backup (.json)</button>
+        <label class="btn ghost" style="margin:0;color:var(--ink)">Import backup<input type="file" id="sImport" accept=".json" hidden></label>
+        <button class="btn ghost" onclick="window.print()">Print / save as PDF</button>
+      </div>
+      <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+      <h3>Sample data</h3>
+      <p class="small muted" id="sSampleInfo"></p>
+      <div class="row">
+        <button class="btn accent" id="sRemoveSample">Remove sample data</button>
+        <button class="btn ghost" id="sReset">Load sample data</button>
+        <button class="btn danger" id="sClearAll">Erase all data</button>
+      </div>
+    </div>
+  </div>
+  <div class="card mt">
+    <h3>About this app</h3>
+    <p class="small" style="margin:0">FleetPilot: Turo Host Growth Suite<br>Developed by <span class="credit">Zaid Adib Ansari</span></p>
+  </div>
+  <div class="card mt">
+    <h3>About the numbers</h3>
+    <p class="small muted">Rates, costs and growth figures in this app are planning estimates, not guarantees. Earnings plan percentages reflect Turo's published US plans at the time this app was built. Check Turo's help center for current terms, and talk to an insurance agent and tax professional before making financial decisions.</p>
+  </div>
+</section>
+
+</main>
+
+<footer id="foot"><div class="in"><div><div class="c2c">Creed-to-Commerce™</div>FleetPilot · Turo Host Growth Suite · Developed by <span class="credit">Zaid Adib Ansari</span></div><div>Not affiliated with or endorsed by Turo Inc.</div></div></footer>
+
+<dialog id="rentDlg">
+  <form method="dialog" id="rentForm">
+    <div class="d-head"><h3 style="margin:0" id="rentDlgTitle">New rental</h3><button class="btn ghost small" value="cancel" formnovalidate>✕</button></div>
+    <div class="d-body">
+      <div class="grid g2">
+        <div class="field"><label for="rCar">Car</label><select id="rCar" required></select></div>
+        <div class="field"><label for="rGuest">Guest name</label><input id="rGuest" placeholder="First name and last initial"></div>
+        <div class="field"><label for="rStart">Start date</label><input type="date" id="rStart" required></div>
+        <div class="field"><label for="rEnd">Return date</label><input type="date" id="rEnd" required></div>
+        <div class="field"><label for="rRate">Daily rate ($)</label><input type="number" id="rRate" required></div>
+        <div class="field"><label for="rExtras">Extras and delivery ($ total)</label><input type="number" id="rExtras" value="0"></div>
+        <div class="field"><label for="rPlan">Earnings plan</label><select id="rPlan"><option value="70">70%</option><option value="80">80%</option><option value="90">90%</option></select></div>
+        <div class="field"><label for="rStatus">Status</label><select id="rStatus"><option value="planned">Planned</option><option value="active">Active</option><option value="completed">Completed</option><option value="cancelled">Cancelled</option></select></div>
+        <div class="field"><label for="rKind">Trip type</label><select id="rKind"><option>Standard</option><option>Airport delivery</option><option>Weekly</option><option>Monthly</option><option>Event / holiday</option><option>Repair-shop replacement</option></select></div>
+        <div class="field"><label for="rMiles">Miles driven</label><input type="number" id="rMiles" placeholder="Fill in after the trip"></div>
+      </div>
+      <div class="field"><label for="rNotes">Notes</label><textarea id="rNotes" placeholder="Handoff details, damage notes, guest requests"></textarea></div>
+      <div class="callout green small" id="rCalc"></div>
+    </div>
+    <div class="d-foot"><button class="btn ghost" value="cancel" formnovalidate>Cancel</button><button class="btn accent" value="save">Save rental</button></div>
+  </form>
+</dialog>
+
+<dialog id="expDlg">
+  <form method="dialog" id="expForm">
+    <div class="d-head"><h3 style="margin:0">Log expense</h3><button class="btn ghost small" value="cancel" formnovalidate>✕</button></div>
+    <div class="d-body">
+      <div class="grid g2">
+        <div class="field"><label for="xCar">Car</label><select id="xCar"></select></div>
+        <div class="field"><label for="xDate">Date</label><input type="date" id="xDate" required></div>
+        <div class="field"><label for="xCat">Category</label><select id="xCat"><option>Cleaning</option><option>Maintenance</option><option>Repairs / damage</option><option>Fuel / charging</option><option>Tolls / parking</option><option>Insurance</option><option>Loan / lease payment</option><option>Delivery / transport</option><option>Supplies</option><option>Other</option></select></div>
+        <div class="field"><label for="xAmt">Amount ($)</label><input type="number" id="xAmt" step="0.01" required></div>
+      </div>
+      <div class="field"><label for="xNote">Note</label><input id="xNote"></div>
+    </div>
+    <div class="d-foot"><button class="btn ghost" value="cancel" formnovalidate>Cancel</button><button class="btn accent" value="save">Save expense</button></div>
+  </form>
+</dialog>
+
+<script src="lib/jspdf.umd.min.js"></script>
+<script src="lib/jspdf.plugin.autotable.min.js"></script>
+
+<dialog id="carDlg">
+  <form method="dialog" id="carForm">
+    <div class="d-head"><h3 style="margin:0" id="carDlgTitle">Add a car</h3><button class="btn ghost small" value="cancel" formnovalidate>✕</button></div>
+    <div class="d-body">
+      <div class="grid g2">
+        <div class="field"><label for="cName">Car (year make model)</label><input id="cName" required></div>
+        <div class="field"><label for="cSeg">Segment</label><select id="cSeg"></select></div>
+        <div class="field"><label for="cValue">Market value ($)</label><input id="cValue" type="number" required></div>
+        <div class="field"><label for="cRate">Average daily rate ($)</label><input id="cRate" type="number" required></div>
+        <div class="field"><label for="cDays">Booked days / month</label><input id="cDays" type="number" max="31" required></div>
+        <div class="field"><label for="cTrips">Trips / month</label><input id="cTrips" type="number" required></div>
+        <div class="field"><label for="cPlan">Earnings plan</label><select id="cPlan"><option value="70">70% · Peace of mind</option><option value="80">80% · Balanced</option><option value="90">90% · More earnings</option></select></div>
+        <div class="field"><label for="cExtras">Extras and delivery income / month ($)</label><input id="cExtras" type="number" value="0"></div>
+        <div class="field"><label for="cPay">Loan or lease payment / month ($)</label><input id="cPay" type="number" value="0"></div>
+        <div class="field"><label for="cIns">Insurance / month ($)</label><input id="cIns" type="number" value="0"></div>
+        <div class="field"><label for="cPerTrip">Cost per trip ($)</label><input id="cPerTrip" type="number" value="25"></div>
+        <div class="field"><label for="cOther">Other costs / month ($)</label><input id="cOther" type="number" value="0"></div>
+      </div>
+    </div>
+    <div class="d-foot"><button class="btn ghost" value="cancel" formnovalidate>Cancel</button><button class="btn accent" value="save" id="carSave">Save car</button></div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ================= DATA ================= */
+const SEGMENTS = {
+  economy:{label:'Economy / compact sedan', f:0.95},
+  midsize:{label:'Midsize sedan', f:1.0},
+  suv:{label:'Compact / midsize SUV', f:1.07},
+  fullsuv:{label:'3-row / full-size SUV', f:1.15},
+  minivan:{label:'Minivan', f:1.12},
+  truck:{label:'Pickup truck', f:1.05},
+  ev:{label:'Electric vehicle', f:0.97},
+  luxury:{label:'Luxury', f:1.12},
+  sports:{label:'Sports / convertible', f:1.2},
+  exotic:{label:'Exotic / high-end', f:1.3}
+};
+const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const KEY='fleetpilot.v1';
+/* ---- date helpers (local dates as YYYY-MM-DD) ---- */
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const pd=s=>{const [y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
+const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const dayDiff=(a,b)=>Math.round((pd(b)-pd(a))/864e5);
+const fmtDate=s=>s?pd(s).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'';
+
+const SAMPLE_FLEET=[
+  {id:'c1',sample:true,name:'2021 Toyota Corolla',seg:'economy',value:17500,rate:49,days:19,trips:6,plan:80,extras:90,pay:310,ins:135,perTrip:25,other:45},
+  {id:'c2',sample:true,name:'2022 Kia Sportage',seg:'suv',value:23000,rate:64,days:16,trips:4,plan:80,extras:120,pay:395,ins:150,perTrip:30,other:50},
+  {id:'c3',sample:true,name:'2020 Tesla Model 3',seg:'ev',value:24000,rate:72,days:13,trips:4,plan:70,extras:60,pay:420,ins:190,perTrip:20,other:40}
+];
+function sampleRentals(){
+  const t=today();const R=(id,car,guest,s,e,rate,extras,plan,status,kind,miles)=>({id,sample:true,carId:car,carName:SAMPLE_FLEET.find(c=>c.id===car).name,guest,start:iso(addDays(t,s)),end:iso(addDays(t,e)),rate,extras,plan,status,kind,miles:miles||'',notes:''});
+  return [
+    R('r1','c1','Aisha M.',-24,-20,49,40,80,'completed','Airport delivery',612),
+    R('r2','c1','James T.',-14,-10,52,0,80,'completed','Standard',388),
+    R('r3','c1','Maria G.',-1,3,49,55,80,'active','Airport delivery'),
+    R('r4','c1','Omar K.',6,13,45,0,80,'planned','Weekly'),
+    R('r5','c2','Linda P.',-18,-13,64,60,80,'completed','Standard',540),
+    R('r6','c2','Yusuf A.',2,5,74,35,80,'planned','Event / holiday'),
+    R('r7','c2','Derek W.',15,22,58,0,80,'planned','Weekly'),
+    R('r8','c3','Sofia R.',-9,-6,72,30,70,'completed','Standard',290),
+    R('r9','c3','Ben C.',-4,-2,72,0,70,'cancelled','Standard'),
+    R('r10','c3','Hana S.',9,12,79,30,70,'planned','Airport delivery')
+  ];
+}
+function sampleExpenses(){
+  const t=today();const X=(id,car,d,cat,amt,note)=>({id,sample:true,carId:car,date:iso(addDays(t,d)),cat,amt,note});
+  return [X('x1','c1',-19,'Cleaning',35,'Post-trip detail'),X('x2','c2',-12,'Maintenance',89,'Oil change and tire rotation'),X('x3','c3',-5,'Fuel / charging',22,'Supercharger top-up'),X('x4','c1',-9,'Tolls / parking',18,'Airport parking')];
+}
+function makeSample(){
+  return {settings:{name:'FleetPilot',tag:'Turo Host Growth Suite',city:''},fleet:structuredClone(SAMPLE_FLEET),rentals:sampleRentals(),expenses:sampleExpenses(),
+    activity:[{t:Date.now(),text:'Sample data loaded so you can explore the app. Remove it in Settings when you are ready.',sample:true}],
+    seasons:[0.9,0.92,1.05,1.05,1.1,1.2,1.25,1.2,1.0,1.0,1.05,1.2],checks:{}};
+}
+const SAMPLE=makeSample();
+let S;
+function normalize(){
+  const base=makeSample();
+  S.settings=Object.assign({},base.settings,S.settings||{});
+  S.fleet=S.fleet||[];S.seasons=S.seasons||base.seasons;S.checks=S.checks||{};
+  S.rentals=S.rentals||[];S.expenses=S.expenses||[];S.activity=S.activity||[];
+  // data saved by the first version had no sample flag
+  S.fleet.forEach(c=>{if(['c1','c2','c3'].includes(c.id)&&c.sample===undefined&&SAMPLE_FLEET.some(s=>s.name===c.name))c.sample=true});
+}
+function load(){try{const r=localStorage.getItem(KEY);S=r?JSON.parse(r):makeSample()}catch(e){S=makeSample()}normalize()}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function logAct(text){S.activity.unshift({t:Date.now(),text});S.activity=S.activity.slice(0,300)}
+const hasSample=()=>S.fleet.some(c=>c.sample)||S.rentals.some(r=>r.sample)||S.expenses.some(x=>x.sample);
+function removeSample(){
+  const ids=new Set(S.fleet.filter(c=>c.sample).map(c=>c.id));
+  S.fleet=S.fleet.filter(c=>!c.sample);
+  S.rentals=S.rentals.filter(r=>!r.sample&&!ids.has(r.carId));
+  S.expenses=S.expenses.filter(x=>!x.sample&&!ids.has(x.carId));
+  S.activity=S.activity.filter(a=>!a.sample);
+  logAct('Sample data removed.');save();renderAll();toast('Sample data removed');
+}
+
+/* ================= HELPERS ================= */
+const $=id=>document.getElementById(id);
+const num=id=>parseFloat($(id).value)||0;
+const money=(n,d=0)=>(n<0?'-':'')+'$'+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),1800)}
+function segOptions(sel){return Object.entries(SEGMENTS).map(([k,v])=>`<option value="${k}" ${k===sel?'selected':''}>${v.label}</option>`).join('')}
+function carCalc(c){
+  const gross=c.rate*c.days+(+c.extras||0);
+  const earn=gross*c.plan/100;
+  const costs=(+c.pay||0)+(+c.ins||0)+(+c.other||0)+(+c.perTrip||0)*(+c.trips||0);
+  const net=earn-costs;
+  return {gross,earn,costs,net,util:c.days/30,margin:earn?net/earn:0,annualYield:c.value?net*12/c.value:0};
+}
+function rentCalc(r){
+  const days=Math.max(1,dayDiff(r.start,r.end));
+  const trip=(+r.rate||0)*days, gross=trip+(+r.extras||0), earn=r.status==='cancelled'?0:gross*(+r.plan||80)/100;
+  return {days,trip,gross,earn};
+}
+const carName=id=>(S.fleet.find(c=>c.id===id)||{}).name;
+const rentCar=r=>carName(r.carId)||((r.carName||'Removed car')+' (removed)');
+function periodStats(from,to){
+  const rs=S.rentals.filter(r=>r.start>=from&&r.start<=to);
+  const live=rs.filter(r=>r.status!=='cancelled');
+  const xs=S.expenses.filter(x=>x.date>=from&&x.date<=to);
+  const earn=live.reduce((a,r)=>a+rentCalc(r).earn,0), gross=live.reduce((a,r)=>a+rentCalc(r).gross,0);
+  const days=live.reduce((a,r)=>a+rentCalc(r).days,0), exp=xs.reduce((a,x)=>a+(+x.amt||0),0);
+  const span=Math.max(1,dayDiff(from,to)+1), cars=Math.max(1,S.fleet.length);
+  return {rs,live,xs,earn,gross,days,exp,net:earn-exp,util:Math.min(1,days/(span*cars)),cancelled:rs.length-live.length,span};
+}
+function health(net){return net>=300?['Strong','b-green']:net>=100?['OK','b-amber']:['Needs review','b-red']}
+
+/* ================= NAV ================= */
+document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('nav.tabs button').forEach(x=>x.classList.toggle('active',x===b));
+  document.querySelectorAll('section.view').forEach(v=>v.classList.toggle('active',v.id==='view-'+b.dataset.view));
+  try{history.replaceState(null,'','#'+b.dataset.view)}catch(e){}
+  window.scrollTo({top:0,behavior:'smooth'});
+}));
+
+/* ================= BRAND ================= */
+function renderBrand(){
+  $('brandName').textContent=S.settings.name||'FleetPilot';
+  $('brandSub').textContent=S.settings.tag||'Turo Host Growth Suite';
+  $('brandCity').textContent=S.settings.city?('📍 '+S.settings.city):'Set your city in Settings';
+  document.title=(S.settings.name||'FleetPilot')+' — Turo Host Growth Suite';
+}
+
+/* ================= DASHBOARD ================= */
+function renderDashboard(){
+  const rows=S.fleet.map(c=>({c,...carCalc(c)}));
+  const tot=rows.reduce((a,r)=>({gross:a.gross+r.gross,earn:a.earn+r.earn,costs:a.costs+r.costs,net:a.net+r.net,days:a.days+r.c.days}),{gross:0,earn:0,costs:0,net:0,days:0});
+  const n=rows.length||1;
+  $('kpis').innerHTML=[
+    ['Cars in fleet',S.fleet.length,'Active listings'],
+    ['Monthly earnings',money(tot.earn),'After the Turo host share'],
+    ['Monthly net profit',money(tot.net),money(tot.net*12)+' per year'],
+    ['Average utilization',Math.round(tot.days/n/30*100)+'%',Math.round(tot.days/n)+' booked days per car']
+  ].map(([l,v,nn])=>`<div class="card kpi"><div class="label">${l}</div><div class="value">${v}</div><div class="note">${nn}</div></div>`).join('');
+
+  $('scoreTable').innerHTML=rows.length?`<thead><tr><th>Car</th><th class="num">Util.</th><th class="num">Net / mo</th><th>Status</th></tr></thead><tbody>`+
+    rows.sort((a,b)=>b.net-a.net).map(r=>{const [h,cls]=health(r.net);return `<tr><td><b>${esc(r.c.name)}</b><div class="small muted">${money(r.c.rate)}/day · ${r.c.plan}% plan</div></td><td class="num">${Math.round(r.util*100)}%</td><td class="num"><b>${money(r.net)}</b></td><td><span class="badge ${cls}">${h}</span></td></tr>`}).join('')+'</tbody>'
+    :`<tbody><tr><td class="empty">No cars yet. Add one in the Fleet tab.</td></tr></tbody>`;
+
+  const moves=[];
+  rows.forEach(r=>{
+    if(r.util<0.45) moves.push(['b-amber',`<b>${esc(r.c.name)}</b> is booked only ${Math.round(r.util*100)}% of the month. Lower its price 5–10% on open dates, or offer a monthly discount.`]);
+    if(r.util>0.8) moves.push(['b-green',`<b>${esc(r.c.name)}</b> is booked ${Math.round(r.util*100)}% of the month. Raise its rate 8–12%. Demand is there.`]);
+    if(r.net<100) moves.push(['b-red',`<b>${esc(r.c.name)}</b> makes ${money(r.net)} a month. Check its costs and plan, or think about selling it.`]);
+    if((+r.c.extras||0)<50) moves.push(['b-navy',`<b>${esc(r.c.name)}</b>: add extras (unlimited miles, prepaid refuel, delivery) to raise trip value.`]);
+  });
+  // actual activity this month
+  const t=today(),mFrom=iso(new Date(t.getFullYear(),t.getMonth(),1)),mTo=iso(new Date(t.getFullYear(),t.getMonth()+1,0));
+  const P=periodStats(mFrom,mTo);
+  $('actualTitle').textContent=t.toLocaleDateString('en-US',{month:'long',year:'numeric'})+' so far (from your rental log)';
+  $('actualKpis').innerHTML=[
+    ['Rentals',P.live.length,P.cancelled?P.cancelled+' cancelled':'Started this month'],
+    ['Earnings',money(P.earn),'From '+money(P.gross)+' in trip charges'],
+    ['Expenses logged',money(P.exp),P.xs.length+' entries'],
+    ['Net so far',money(P.net),P.days+' booked days']
+  ].map(([l,v,nn])=>`<div class="card kpi"><div class="label">${l}</div><div class="value">${v}</div><div class="note">${nn}</div></div>`).join('');
+  $('sampleBanner').innerHTML=hasSample()?`<div class="sample-banner"><span>👀 You're looking at <b>sample data</b>. Remove it when you're ready to enter your own cars and rentals.</span><button class="btn small" data-rmsample>Remove sample data</button></div>`:'';
+  const upcoming=S.rentals.filter(r=>r.status==='planned'&&r.start<=iso(addDays(t,2))&&r.start>=iso(t));
+  upcoming.forEach(r=>moves.unshift(['b-navy',`Upcoming handoff: <b>${esc(rentCar(r))}</b> to ${esc(r.guest||'guest')} on ${fmtDate(r.start)}. Clean the car and send pickup instructions.`]));
+  const overdue=S.rentals.filter(r=>r.status==='active'&&r.end<iso(t));
+  overdue.forEach(r=>moves.unshift(['b-red',`<b>${esc(rentCar(r))}</b> was due back ${fmtDate(r.end)}. Mark the trip completed or contact the guest.`]));
+  const avgNet=tot.net/n;
+  if(rows.length && avgNet>=250) moves.unshift(['b-green',`Average profit is ${money(avgNet)} per car. If you have 2–3 months of costs saved, you're ready to add a car. Test one in the <b>Deal Analyzer</b>.`]);
+  $('nextMoves').innerHTML=moves.length?moves.slice(0,6).map(([c,t])=>`<div style="display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)"><span class="badge ${c}" style="height:fit-content">●</span><div class="small">${t}</div></div>`).join(''):'<p class="muted small">Add cars to get suggestions.</p>';
+}
+
+/* ================= FLEET ================= */
+function renderFleet(){
+  $('fleetTable').innerHTML=S.fleet.length?`<thead><tr><th>Car</th><th class="num">Rate</th><th class="num">Days</th><th class="num">Earnings</th><th class="num">Costs</th><th class="num">Net</th><th class="num">Yearly return on value</th><th></th></tr></thead><tbody>`+
+  S.fleet.map(c=>{const r=carCalc(c);const [h,cls]=health(r.net);return `<tr>
+    <td><b>${esc(c.name)}</b><div class="small muted">${SEGMENTS[c.seg]?.label||''} · ${c.plan}% plan</div></td>
+    <td class="num">${money(c.rate)}</td><td class="num">${c.days}</td>
+    <td class="num">${money(r.earn)}</td><td class="num">${money(r.costs)}</td>
+    <td class="num"><span class="badge ${cls}">${money(r.net)}</span></td>
+    <td class="num">${Math.round(r.annualYield*100)}%</td>
+    <td style="white-space:nowrap"><button class="btn ghost small" data-edit="${c.id}">Edit</button> <button class="btn danger small" data-del="${c.id}">Remove</button></td></tr>`}).join('')+'</tbody>'
+  :`<tbody><tr><td class="empty">No cars yet. Click <b>+ Add a car</b>.</td></tr></tbody>`;
+}
+let editing=null;
+function openCar(c){
+  editing=c?c.id:null;
+  $('carDlgTitle').textContent=c?'Edit car':'Add a car';
+  $('cSeg').innerHTML=segOptions(c?.seg||'economy');
+  const d=c||{name:'',value:'',rate:'',days:15,trips:5,plan:80,extras:0,pay:0,ins:0,perTrip:25,other:0};
+  [['cName','name'],['cValue','value'],['cRate','rate'],['cDays','days'],['cTrips','trips'],['cExtras','extras'],['cPay','pay'],['cIns','ins'],['cPerTrip','perTrip'],['cOther','other']].forEach(([i,k])=>$(i).value=d[k]);
+  $('cPlan').value=d.plan;
+  $('carDlg').showModal();
+}
+$('addCarBtn').onclick=()=>openCar(null);
+$('fleetTable').addEventListener('click',e=>{
+  const ed=e.target.dataset.edit,dl=e.target.dataset.del;
+  if(ed) openCar(S.fleet.find(c=>c.id===ed));
+  if(dl){const c=S.fleet.find(x=>x.id===dl);if(!confirm('Remove '+(c?c.name:'this car')+' from the fleet? Its rental history is kept.'))return;
+    S.rentals.forEach(r=>{if(r.carId===dl)r.carName=c.name});logAct('Car removed: '+c.name);S.fleet=S.fleet.filter(x=>x.id!==dl);save();renderAll();toast('Car removed')}
+});
+$('carForm').addEventListener('submit',e=>{
+  if(e.submitter && e.submitter.value!=='save') return;
+  const c={id:editing||('c'+Date.now()),name:$('cName').value.trim()||'Untitled car',seg:$('cSeg').value,value:num('cValue'),rate:num('cRate'),days:Math.min(31,num('cDays')),trips:num('cTrips'),plan:+$('cPlan').value,extras:num('cExtras'),pay:num('cPay'),ins:num('cIns'),perTrip:num('cPerTrip'),other:num('cOther')};
+  const i=S.fleet.findIndex(x=>x.id===c.id);
+  if(i>=0){c.sample=S.fleet[i].sample;S.fleet[i]=c;logAct('Car updated: '+c.name)} else {S.fleet.push(c);logAct('Car added: '+c.name)}
+  save();renderAll();toast('Car saved');
+});
+
+/* ================= PRICING ================= */
+let targetRate=0;
+function suggestedRate(){
+  const seg=SEGMENTS[$('pSeg').value]||SEGMENTS.midsize;
+  const value=num('pValue'),mkt=+$('pMarket').value,year=num('pAge');
+  const age=Math.max(0,new Date().getFullYear()-year);
+  let base=(18+value*0.0016)*seg.f*mkt;
+  base*=age<=2?1.04:age>=8?0.9:1;
+  const comp=num('pComp');
+  if(comp>0) base=base*0.4+comp*0.6;
+  return {base:Math.round(base),low:Math.round(base*0.85),high:Math.round(base*1.2),age,comp};
+}
+function renderPricing(){
+  const r=suggestedRate();targetRate=r.base;
+  $('pRate').textContent=money(r.base)+'/day';
+  $('pLow').textContent='Floor '+money(r.low);
+  $('pHigh').textContent='Ceiling '+money(r.high);
+  $('pBar').style.width=Math.min(100,(r.base/(r.high*1.1))*100)+'%';
+  $('pNote').textContent=(r.comp?'Blends 60% of the local competitor price with 40% of the value-based estimate. ':'Value-based estimate. Add competitor prices to make it more accurate. ')+(r.age>=8?'Older cars get a 10% reduction; keep them priced for value. ':'')+'Price toward the floor for your first 5 reviews, then move toward the ceiling.';
+
+  // break-even
+  const fixed=num('bFixed'),days=Math.max(1,num('bDays')),trips=num('bTrips'),pt=num('bPerTrip'),plan=+$('bPlan').value/100,m=+$('bMargin').value;
+  const be=(fixed+trips*pt)/(days*plan);const min=be*m;
+  $('bBE').textContent=money(be)+'/day';$('bMin').textContent=money(min)+'/day';
+  const v=$('bVerdict');
+  if(r.base>=min){v.className='callout green mt';v.innerHTML=`The target rate of <b>${money(r.base)}</b> clears your minimum of ${money(min)}. Expected profit is about <b>${money(r.base*days*plan-fixed-trips*pt)}/month</b>.`}
+  else{v.className='callout mt';v.innerHTML=`The target rate of <b>${money(r.base)}</b> is below your minimum of ${money(min)}. Lower your fixed costs, get more booked days, or choose a different car. At this rate, profit would be ${money(r.base*days*plan-fixed-trips*pt)}/month.`}
+
+  // ladder
+  const B=r.base;const L=[
+    ['Weekday (Mon–Thu)',B,'Base rate'],
+    ['Weekend (Fri–Sun)',B*1.18,'+15–20%'],
+    ['Holiday / big event',B*1.45,'+30–60%; set a 2–3 day minimum'],
+    ['Slow season',B*0.88,'−10–15%'],
+    ['Last-minute open date (<72 hrs)',B*0.9,'−10%, only if the date would otherwise go unbooked'],
+    ['3+ day trip',B*0.93,'Discount 5–8%'],
+    ['Weekly (7+ days)',B*0.85,'Discount 12–18%'],
+    ['Monthly (30+ days)',B*0.68,'Discount 25–35%; compare with local lease rates']
+  ];
+  $('ladder').innerHTML='<thead><tr><th>Situation</th><th class="num">Daily price</th><th class="num">Trip total</th><th>Rule</th></tr></thead><tbody>'+
+    L.map(([n,p,rule],i)=>{const d=i===5?3:i===6?7:i===7?30:1;return `<tr><td><b>${n}</b></td><td class="num">${money(p)}</td><td class="num">${d>1?money(p*d)+' / '+d+'d':'—'}</td><td class="small muted">${rule}</td></tr>`}).join('')+'</tbody>';
+
+  // seasons
+  $('seasonGrid').innerHTML=MONTHS.map((mo,i)=>`<div class="m"><b>${mo}</b><input type="number" step="0.05" min="0.5" max="2" value="${S.seasons[i]}" data-season="${i}" aria-label="${mo} multiplier"><div class="r">${money(B*S.seasons[i])}</div></div>`).join('');
+
+  // plan comparison
+  const rev=num('ePrice')*12,inc=num('eInc');
+  const plans=[['Peace of mind',70,250],['Balanced',80,1500],['More earnings',90,2750]];
+  const res=plans.map(([n,p,d])=>({n,p,d,keep:rev*p/100,dmg:inc*d,net:rev*p/100-inc*d}));
+  const best=res.reduce((a,b)=>b.net>a.net?b:a);
+  $('planTable').innerHTML='<thead><tr><th>Plan</th><th class="num">You keep / yr</th><th class="num">Damage costs</th><th class="num">Net / yr</th></tr></thead><tbody>'+
+    res.map(x=>`<tr><td><b>${x.n}</b> <span class="small muted">${x.p}%</span> ${x===best?'<span class="badge b-green">Best</span>':''}</td><td class="num">${money(x.keep)}</td><td class="num">−${money(x.dmg)}</td><td class="num"><b>${money(x.net)}</b></td></tr>`).join('')+'</tbody>';
+}
+$('seasonGrid').addEventListener('input',e=>{const i=e.target.dataset.season;if(i!==undefined){S.seasons[i]=parseFloat(e.target.value)||1;save();e.target.nextElementSibling.textContent=money(targetRate*S.seasons[i])}});
+['pSeg','pValue','pMarket','pAge','pComp','bFixed','bDays','bTrips','bPerTrip','bPlan','bMargin','ePrice','eInc'].forEach(id=>$(id).addEventListener('input',renderPricing));
+
+/* ================= DEAL ANALYZER ================= */
+function loanPmt(P,apr,n){const r=apr/1200;if(P<=0)return 0;if(r===0)return P/n;return P*r/(1-Math.pow(1+r,-n))}
+function renderDeal(){
+  const price=num('dPrice'),down=num('dDown'),apr=num('dApr'),term=Math.max(1,num('dTerm')),setup=num('dSetup'),ins=num('dIns'),rate=num('dRate'),days=num('dDays'),plan=+$('dPlan').value,ops=num('dOps');
+  const pmt=loanPmt(price-down,apr,term);
+  const gross=rate*days, earn=gross*plan/100, costs=pmt+ins+ops, net=earn-costs, cash=down+setup;
+  const payback=net>0?cash/net:Infinity, coc=cash?net*12/cash:0, ratio=price?gross/price:0;
+  const rules=[
+    [net>=250,'Profit of at least $250/month after all costs',money(net)],
+    [payback<=18,'Earns back your cash within 18 months',isFinite(payback)?payback.toFixed(1)+' mo':'never'],
+    [ratio>=0.04,'Monthly trip revenue is at least 4% of the price',(ratio*100).toFixed(1)+'%'],
+    [costs<=earn*0.65,'Costs are no more than 65% of earnings',earn?Math.round(costs/earn*100)+'%':'—'],
+    [days<=22,'Booked-days estimate is realistic (22 or fewer)',days+' days']
+  ];
+  const passed=rules.filter(r=>r[0]).length;
+  let v,col,why;
+  if(passed>=4&&net>=250){v='✅ Strong buy';col='var(--green)';why='This car meets the buying rules. Negotiate hard and buy it.'}
+  else if(passed>=3&&net>=100){v='⚠️ Proceed with caution';col='var(--amber)';why='It can work, but the margin is thin. Push the price down, put more money down, or find a cheaper loan.'}
+  else{v='❌ Pass';col='var(--red)';why='The numbers don\'t work. Your cash will earn more in a different car.'}
+  $('dVerdict').textContent=v;$('dVerdict').style.color=col;$('dWhy').textContent=why;
+  $('dKpis').innerHTML=[['Monthly net',money(net)],['Loan payment',money(pmt)],['Cash needed',money(cash)],['Yearly return on cash',Math.round(coc*100)+'%']].map(([l,x])=>`<div class="kpi"><div class="label">${l}</div><div class="value" style="font-size:22px">${x}</div></div>`).join('');
+  $('dRules').innerHTML=rules.map(([ok,t,val])=>`<div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)"><span class="small">${ok?'✅':'❌'} ${t}</span><span class="badge ${ok?'b-green':'b-red'}">${val}</span></div>`).join('');
+  return {pmt,ins,ops};
+}
+['dName','dSeg','dPrice','dDown','dApr','dTerm','dSetup','dIns','dRate','dDays','dPlan','dOps'].forEach(id=>$(id).addEventListener('input',renderDeal));
+$('dToFleet').onclick=()=>{const x=renderDeal();logAct('Car added from Deal Analyzer: '+($('dName').value||'New car'));S.fleet.push({id:'c'+Date.now(),name:$('dName').value||'New car',seg:$('dSeg').value,value:num('dPrice'),rate:num('dRate'),days:num('dDays'),trips:Math.max(1,Math.round(num('dDays')/3.5)),plan:+$('dPlan').value,extras:0,pay:Math.round(x.pmt),ins:x.ins,perTrip:0,other:x.ops});save();renderAll();toast('Added to fleet')};
+
+/* ================= GROWTH ================= */
+function simulate(){
+  const cars0=Math.max(0,Math.round(num('gCars'))),netPer=num('gNet'),reinv=Math.min(100,Math.max(0,num('gReinvest')))/100,cost=Math.max(1,num('gCost')),target=Math.max(cars0,Math.round(num('gTarget'))),months=Math.min(120,Math.max(6,Math.round(num('gMonths')))),coYr=num('gCohost'),coNet=num('gCoNet');
+  let cash=num('gCash'),owned=cars0,co=0,draws=0,hit=null;const log=[],buys=[];
+  for(let m=1;m<=months;m++){
+    if(coYr>0 && m%Math.max(1,Math.round(12/coYr))===0 && owned+co<target){co++;buys.push({m,type:'Co-hosted car',cash})}
+    const profit=owned*netPer+co*coNet;
+    cash+=profit*reinv;draws+=profit*(1-reinv);
+    while(cash>=cost && owned+co<target){cash-=cost;owned++;buys.push({m,type:'Bought car',cash})}
+    if(hit===null && owned+co>=target) hit=m;
+    log.push({m,owned,co,total:owned+co,profit,cash});
+  }
+  return {log,buys,hit,draws,months,target};
+}
+function lineChart(el,data,key,label,fmt,color){
+  const W=560,H=200,p={l:56,r:12,t:24,b:28};
+  const max=Math.max(1,...data.map(d=>d[key]))*1.1;
+  const x=i=>p.l+(i/(data.length-1||1))*(W-p.l-p.r), y=v=>H-p.b-(v/max)*(H-p.t-p.b);
+  const pts=data.map((d,i)=>`${x(i).toFixed(1)},${y(d[key]).toFixed(1)}`).join(' ');
+  const ticks=[0,.5,1].map(f=>max*f);
+  const xt=data.filter((d,i)=>i===0||(d.m%12===0)||i===data.length-1);
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><text x="${p.l}" y="14" font-size="12" font-weight="700" fill="#5f6b63">${label}</text>
+  ${ticks.map(t=>`<line x1="${p.l}" x2="${W-p.r}" y1="${y(t)}" y2="${y(t)}" stroke="#e6dcc6"/><text x="${p.l-6}" y="${y(t)+4}" font-size="11" text-anchor="end" fill="#5d6876">${fmt(t)}</text>`).join('')}
+  ${xt.map(d=>`<text x="${x(d.m-1)}" y="${H-8}" font-size="11" text-anchor="middle" fill="#5d6876">M${d.m}</text>`).join('')}
+  <polygon points="${p.l},${H-p.b} ${pts} ${x(data.length-1)},${H-p.b}" fill="${color}" opacity=".12"/>
+  <polyline points="${pts}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="${x(data.length-1)}" cy="${y(data[data.length-1][key])}" r="4" fill="${color}"/>
+  <text x="${x(data.length-1)-6}" y="${y(data[data.length-1][key])-8}" font-size="12" font-weight="700" text-anchor="end" fill="${color}">${fmt(data[data.length-1][key])}</text></svg>`;
+}
+function renderGrowth(){
+  const r=simulate();const last=r.log[r.log.length-1];
+  $('gKpis').innerHTML=[
+    ['Fleet at month '+r.months,last.total+' cars',last.owned+' owned · '+last.co+' co-hosted'],
+    ['Target reached',r.hit?('Month '+r.hit):'Not within plan',r.hit?('About '+(r.hit/12).toFixed(1)+' years'):'Reinvest more profit or extend the plan'],
+    ['Monthly profit at end',money(last.profit),money(last.profit*12)+' per year'],
+    ['Total owner pay',money(r.draws),'Profit not reinvested']
+  ].map(([l,v,n])=>`<div class="kpi"><div class="label">${l}</div><div class="value" style="font-size:22px">${v}</div><div class="note">${n}</div></div>`).join('');
+  lineChart($('gChart'),r.log,'total','Fleet size (cars)',v=>Math.round(v),'#0e3b2e');
+  lineChart($('gChart2'),r.log,'profit','Monthly profit',v=>'$'+(v>=1000?(v/1000).toFixed(1)+'k':Math.round(v)),'#b08a17');
+  $('gTimeline').innerHTML=r.buys.length?'<thead><tr><th>Month</th><th>Event</th><th class="num">Fleet after</th><th class="num">Cash left</th></tr></thead><tbody>'+
+    r.buys.map((b,i)=>`<tr><td>Month ${b.m}</td><td><span class="badge ${b.type==='Bought car'?'b-green':'b-navy'}">${b.type}</span></td><td class="num">${num('gCars')+i+1}</td><td class="num">${money(b.cash)}</td></tr>`).join('')+'</tbody>'
+    :'<tbody><tr><td class="empty">No new cars in this plan. Raise profit per car, reinvest more, or lower the cash needed per car.</td></tr></tbody>';
+}
+['gCars','gNet','gCash','gReinvest','gCost','gTarget','gMonths','gCohost','gCoNet'].forEach(id=>$(id).addEventListener('input',renderGrowth));
+$('gFromFleet').onclick=()=>{if(!S.fleet.length){toast('Add cars to your fleet first');return}
+  const t=S.fleet.reduce((a,c)=>a+carCalc(c).net,0);$('gCars').value=S.fleet.length;$('gNet').value=Math.round(t/S.fleet.length);renderGrowth();toast('Fleet numbers loaded')};
+
+const ROADMAP=[
+  {t:'Phase 1 · Foundation (1–3 cars)',goal:'Prove the model, earn All-Star Host status, and build a repair fund.',items:[
+    'Check that your auto policy and loan allow car sharing','Open a separate business bank account','Set up bookkeeping (track every trip and expense)','Take 10+ professional-quality photos per car','Reach 4.9★ or higher over the first 10 trips','Build a repair fund equal to 1 damage responsibility amount','Write a cleaning and handoff checklist','Install GPS trackers in every car']},
+  {t:'Phase 2 · Systems (4–8 cars)',goal:'Stop being the bottleneck. Systems and helpers run the day-to-day.',items:[
+    'Form an LLC (ask a CPA or attorney)','Hire a part-time cleaner or turnover helper','Use remote unlock or a key box for contactless handoffs','Set up templated guest messages','Find a mechanic and body shop that give fleet pricing','Plan for 2–3 cars to be booked at the airport at once','Pick 1–2 core models to simplify parts and cleaning','Track utilization and profit per car every month']},
+  {t:'Phase 3 · Scale (9–20 cars)',goal:'Buy cars like a business, and diversify where revenue comes from.',items:[
+    'Get business credit and a fleet financing relationship','Add co-hosted cars from other owners (written agreement)','Get a commercial or fleet insurance quote','Rent a dedicated parking or staging spot','Hire a part-time operations manager','Add 1–2 premium or specialty cars for higher rates','Set a quarterly sell-and-replace schedule for older cars','Run social media promotion every month']},
+  {t:'Phase 4 · Fleet business (20+ cars)',goal:'Treat it like a rental company with clear numbers and leadership.',items:[
+    'Write a business plan with 3-year projections','Build a dashboard of revenue, utilization and claims','Write a staff training manual','Diversify into longer-term rentals or rideshare drivers','Review insurance and protection plans every year','Look at a second market or a second airport']}
+];
+function renderRoadmap(){
+  let done=0,total=0;
+  $('roadmap').innerHTML=ROADMAP.map((ph,pi)=>{
+    const items=ph.items.map((it,ii)=>{const k=pi+'-'+ii;total++;const ck=!!S.checks[k];if(ck)done++;
+      return `<label class="check ${ck?'done':''}"><input type="checkbox" data-ck="${k}" ${ck?'checked':''}><span>${esc(it)}</span></label>`}).join('');
+    return `<div class="phase" style="margin-bottom:18px"><span class="dot"></span><h3 style="margin-bottom:2px">${ph.t}</h3><p class="small muted" style="margin:0 0 6px">${ph.goal}</p><div class="grid g2" style="gap:0 16px">${items}</div></div>`}).join('');
+  $('roadProg').textContent=done+' of '+total+' done';
+}
+$('roadmap').addEventListener('change',e=>{const k=e.target.dataset.ck;if(k){S.checks[k]=e.target.checked;save();renderRoadmap()}});
+
+/* ================= PROMOTE ================= */
+const LIST_CHECKS=['At least 10 bright, clean photos (exterior, interior, trunk, dashboard)','A cover photo taken at golden hour, three-quarter front angle','The title says who the car is for (e.g. "Airport-ready, 38 MPG")','The description covers features, rules, handoff steps and what\'s included','Instant Book is turned on','Delivery to the airport and popular hotels is set up','Weekly and monthly discounts are set','Extras are added (unlimited miles, prepaid refuel, child seat)','The calendar is open at least 90 days ahead','Every review gets a reply within 24 hours'];
+function renderListCheck(){
+  $('listCheck').innerHTML=LIST_CHECKS.map((t,i)=>{const k='L'+i,ck=!!S.checks[k];return `<label class="check ${ck?'done':''}"><input type="checkbox" data-ck="${k}" ${ck?'checked':''}><span>${esc(t)}</span></label>`}).join('');
+}
+$('listCheck').addEventListener('change',e=>{const k=e.target.dataset.ck;if(k){S.checks[k]=e.target.checked;save();renderListCheck()}});
+function renderPromoCars(){$('mCar').innerHTML=S.fleet.length?S.fleet.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join(''):'<option value="">(Add cars in Fleet)</option>'}
+const AUD={
+  travel:{who:'travelers flying in',hook:'Skip the rental counter line.',tags:['#airportcar','#travelsmart','#skipthecounter'],angle:'Delivered to the airport so you can land and drive.'},
+  local:{who:'locals whose own car is in the shop',hook:'Car in the shop? Keep your week moving.',tags:['#carinshop','#localrental','#getaroundtown'],angle:'Flexible pickup and a reliable car while yours is being fixed.'},
+  biz:{who:'business travelers',hook:'Show up to the meeting in style.',tags:['#businesstravel','#worktrip','#roadwarrior'],angle:'Clean, quiet and comfortable, with easy contactless pickup.'},
+  family:{who:'families visiting town',hook:'Room for the whole crew and all the luggage.',tags:['#familytrip','#roadtripwithkids','#familytravel'],angle:'Spotless, roomy and ready for car seats and luggage.'},
+  adventure:{who:'road-trippers',hook:'Your next road trip starts here.',tags:['#roadtrip','#weekendgetaway','#explore'],angle:'Comfortable over long distances and ready for the open road.'}
+};
+function genPromo(){
+  const c=S.fleet.find(x=>x.id===$('mCar').value)||{name:'our car',rate:50};
+  const a=AUD[$('mAud').value];const feats=$('mFeat').value.split(',').map(s=>s.trim()).filter(Boolean);
+  const city=S.settings.city||'your city';const biz=S.settings.name||'our team';const link=$('mLink').value.trim()||'[your Turo link]';
+  const cityTag='#'+city.split(',')[0].replace(/[^a-z0-9]/gi,'').toLowerCase();
+  const title=`${c.name} · ${feats[0]||'Clean & reliable'} · Perfect for ${a.who.split(' ')[0]}`;
+  const desc=`${a.hook}
+
+This ${c.name} is ready for ${a.who} in ${city}. ${a.angle}
+
+✔ ${feats.join('\n✔ ')}
+✔ Cleaned and sanitized before every trip
+✔ Fast, friendly replies from ${biz}
+
+Handoff: contactless pickup with clear instructions sent before your trip. Delivery available.
+
+Rules: no smoking, no pets without approval, and please return with the same fuel level (or add prepaid refuel).
+
+Book with confidence. We're here to make your trip easy.`;
+  const ig=`${a.hook} 🚗✨
+
+The ${c.name} is available in ${city}. ${feats.slice(0,3).join(' · ')}
+
+Book on Turo 👉 link in bio
+${cityTag} #turo #turohost #carrental ${a.tags.join(' ')} ${cityTag}rentals`;
+  const tt=`🎬 Hook (0–2s): "${a.hook}"
+🎬 Shot 2: Slow walk-around of the ${c.name} at golden hour
+🎬 Shot 3: Close-ups: ${feats.slice(0,3).join(', ')||'interior details'}
+🎬 Shot 4: Keyless handoff or airport delivery clip
+🎬 CTA: "Book it on Turo, link in bio." On-screen text: ${city} · from ${money(c.rate)}/day
+Sound: trending upbeat audio · Caption: ${a.tags.join(' ')} #turo`;
+  const msg=`Hi [Guest name]! Thanks for choosing ${biz}. We hope the ${c.name} made your trip easy.
+
+If you have a minute, a review on Turo means a lot to a small business like ours. 🙏
+
+You're welcome back anytime. Safe travels!`;
+  const partner=`Hi [Name], I run ${biz}, a local car-sharing business in ${city}. When your customers need a car (repairs, visiting family, events), we can deliver a clean, reliable car to them. Here's our Turo profile: ${link}. Could I leave a few cards at your front desk?`;
+  const out=[['Listing title',title],['Listing description',desc],['Instagram caption',ig],['TikTok / Reels script',tt],['Review request message',msg],['Local partner outreach',partner]];
+  $('mOutputs').innerHTML=out.map(([h,t],i)=>`<div class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">${h}</h3><button class="btn ghost small" data-copy="${i}">Copy</button></div><div class="out mt" id="out${i}">${esc(t)}</div></div>`).join('');
+}
+$('mGen').onclick=genPromo;
+$('mOutputs').addEventListener('click',e=>{const i=e.target.dataset.copy;if(i===undefined)return;const t=$('out'+i).textContent;
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Copied'),()=>{const r=document.createRange();r.selectNodeContents($('out'+i));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Selected. Press Ctrl/Cmd+C')})});
+
+/* ================= SETTINGS ================= */
+function renderSettings(){$('sName').value=S.settings.name;$('sTag').value=S.settings.tag;$('sCity').value=S.settings.city}
+$('sSave').onclick=()=>{S.settings={name:$('sName').value.trim()||'FleetPilot',tag:$('sTag').value.trim(),city:$('sCity').value.trim()};save();renderBrand();toast('Settings saved')};
+$('sExport').onclick=()=>{const b=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='fleetpilot-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('sImport').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!Array.isArray(d.fleet))throw 0;S=d;normalize();logAct('Backup restored from file.');save();renderAll();toast('Backup restored')}catch(err){toast('That file is not a valid backup')}};r.readAsText(f);e.target.value=''};
+$('sReset').onclick=()=>{
+  if(hasSample()){toast('Sample data is already loaded');return}
+  const fresh=makeSample();
+  S.fleet=fresh.fleet.concat(S.fleet.filter(c=>!['c1','c2','c3'].includes(c.id)));
+  S.rentals=fresh.rentals.concat(S.rentals);S.expenses=fresh.expenses.concat(S.expenses);S.activity=fresh.activity.concat(S.activity);
+  save();renderAll();toast('Sample data loaded alongside your own data')};
+$('sRemoveSample').onclick=()=>{if(!hasSample()){toast('There is no sample data to remove');return}
+  if(confirm('Remove all sample cars, rentals and expenses? Your own entries are kept.'))removeSample()};
+$('sClearAll').onclick=()=>{if(!confirm('Erase ALL cars, rentals, expenses and checklist progress? Export a backup first if you need one. This cannot be undone.'))return;
+  const keep=S.settings;S=makeSample();S.settings=keep;S.fleet=[];S.rentals=[];S.expenses=[];S.activity=[];logAct('All data erased.');save();renderAll();toast('All data erased')};
+document.addEventListener('click',e=>{if(e.target.closest('[data-rmsample]')&&confirm('Remove all sample cars, rentals and expenses? Your own entries are kept.'))removeSample()});
+function renderSampleInfo(){
+  const n=[S.fleet.filter(c=>c.sample).length,S.rentals.filter(r=>r.sample).length,S.expenses.filter(x=>x.sample).length];
+  $('sSampleInfo').textContent=hasSample()?`Sample data loaded: ${n[0]} cars, ${n[1]} rentals and ${n[2]} expenses. Removing it keeps everything you entered yourself.`:'No sample data loaded. Everything here is your own data.';
+}
+
+/* ================= RENTALS ================= */
+const STATUS={planned:['Planned','b-amber'],active:['Active','b-red'],completed:['Completed','b-green'],cancelled:['Cancelled','b-navy']};
+const NEXT={planned:['active','Start trip'],active:['completed','Complete']};
+function carOpts(sel,withAll){return (withAll?'<option value="">All cars</option>':'')+S.fleet.map(c=>`<option value="${c.id}" ${c.id===sel?'selected':''}>${esc(c.name)}</option>`).join('')}
+function renderRentals(){
+  const t=iso(today());
+  const planned=S.rentals.filter(r=>r.status==='planned'), active=S.rentals.filter(r=>r.status==='active');
+  const done30=S.rentals.filter(r=>r.status==='completed'&&r.end>=iso(addDays(today(),-30)));
+  $('rentKpis').innerHTML=[
+    ['Planned rentals',planned.length,money(planned.reduce((a,r)=>a+rentCalc(r).earn,0))+' expected earnings'],
+    ['Active now',active.length,active.filter(r=>r.end<t).length?active.filter(r=>r.end<t).length+' overdue':'On the road'],
+    ['Completed (30 days)',done30.length,money(done30.reduce((a,r)=>a+rentCalc(r).earn,0))+' earned'],
+    ['Next handoff',planned.length?fmtDate(planned.map(r=>r.start).sort()[0]).replace(/, \d{4}/,''):'—',planned.length?esc(rentCar(planned.slice().sort((a,b)=>a.start<b.start?-1:1)[0])):'Nothing scheduled']
+  ].map(([l,v,n])=>`<div class="card kpi"><div class="label">${l}</div><div class="value">${v}</div><div class="note">${n}</div></div>`).join('');
+
+  // 30-day calendar
+  const days=[...Array(30)].map((_,i)=>addDays(today(),i));
+  const g=$('availGrid');g.style.gridTemplateColumns=`160px repeat(30,1fr)`;
+  let h='<div></div>'+days.map(d=>`<div class="dh ${d.getDay()%6===0?'we':''}">${d.getDate()===1||d===days[0]?d.toLocaleDateString('en-US',{month:'short'})+' ':''}${d.getDate()}</div>`).join('');
+  if(!S.fleet.length) h+=`<div class="cn muted" style="grid-column:1/-1;padding:12px 0">Add cars in the Fleet tab to see the booking calendar.</div>`;
+  S.fleet.forEach(c=>{
+    h+=`<div class="cn" title="${esc(c.name)}">${esc(c.name)}</div>`;
+    days.forEach(d=>{const ds=iso(d);const r=S.rentals.find(r=>r.carId===c.id&&r.status!=='cancelled'&&ds>=r.start&&(ds<r.end||(r.start===r.end&&ds===r.start)));
+      h+=`<div class="cell ${r?r.status:''}" title="${r?esc((r.guest||'Guest')+' · '+STATUS[r.status][0]+' · '+fmtDate(r.start)+' to '+fmtDate(r.end)):ds+' open'}"></div>`});
+  });
+  g.innerHTML=h;
+
+  // filters
+  const fc=$('fCar').value;$('fCar').innerHTML=carOpts(fc,true);
+  const fs=$('fStatus').value,fm=$('fMonth').value;
+  const list=S.rentals.filter(r=>(!fs||r.status===fs)&&(!fc||r.carId===fc)&&(!fm||r.start.slice(0,7)===fm||r.end.slice(0,7)===fm)).sort((a,b)=>a.start<b.start?1:-1);
+  $('rentTable').innerHTML=list.length?`<thead><tr><th>Dates</th><th>Car</th><th>Guest</th><th class="num">Days</th><th class="num">Trip charges</th><th class="num">You earn</th><th>Status</th><th></th></tr></thead><tbody>`+
+    list.map(r=>{const k=rentCalc(r),[sl,sc]=STATUS[r.status]||STATUS.planned,nx=NEXT[r.status];
+      return `<tr><td style="white-space:nowrap">${fmtDate(r.start).replace(/, \d{4}/,'')} → ${fmtDate(r.end)}<div class="small muted">${esc(r.kind||'')}</div></td><td>${esc(rentCar(r))}</td><td>${esc(r.guest||'—')}</td>
+      <td class="num">${k.days}</td><td class="num">${money(k.gross)}</td><td class="num"><b>${money(k.earn)}</b></td><td><span class="badge ${sc}">${sl}</span></td>
+      <td style="white-space:nowrap">${nx?`<button class="btn small" data-adv="${r.id}">${nx[1]}</button> `:''}<button class="btn ghost small" data-redit="${r.id}">Edit</button> <button class="btn danger small" data-rdel="${r.id}">✕</button></td></tr>`}).join('')+'</tbody>'
+    :`<tbody><tr><td class="empty">No rentals match. Click <b>+ New rental</b> to log a booking.</td></tr></tbody>`;
+
+  const xs=S.expenses.slice().sort((a,b)=>a.date<b.date?1:-1).slice(0,40);
+  $('expTable').innerHTML=xs.length?'<thead><tr><th>Date</th><th>Car</th><th>Category</th><th class="num">Amount</th><th></th></tr></thead><tbody>'+
+    xs.map(x=>`<tr><td style="white-space:nowrap">${fmtDate(x.date).replace(/, \d{4}/,'')}</td><td class="small">${esc(x.carId?(carName(x.carId)||'Removed car'):'General')}</td><td class="small">${esc(x.cat)}${x.note?`<div class="muted">${esc(x.note)}</div>`:''}</td><td class="num">${money(+x.amt,2)}</td><td><button class="btn danger small" data-xdel="${x.id}">✕</button></td></tr>`).join('')+'</tbody>'
+    :'<tbody><tr><td class="empty">No expenses logged yet.</td></tr></tbody>';
+
+  $('feed').innerHTML=S.activity.length?S.activity.slice(0,25).map(a=>`<div><time>${new Date(a.t).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}</time>${esc(a.text)}</div>`).join(''):'<p class="muted small">Activity shows up here as you add cars, rentals and expenses.</p>';
+}
+['fStatus','fCar','fMonth'].forEach(id=>$(id).addEventListener('input',renderRentals));
+let rEditing=null;
+function openRental(r){
+  if(!S.fleet.length){toast('Add a car in the Fleet tab first');return}
+  rEditing=r?r.id:null;$('rentDlgTitle').textContent=r?'Edit rental':'New rental';
+  const c0=S.fleet.find(c=>c.id===r?.carId)||S.fleet[0];
+  $('rCar').innerHTML=carOpts(c0.id);
+  const t=today();
+  $('rGuest').value=r?.guest||'';$('rStart').value=r?.start||iso(addDays(t,1));$('rEnd').value=r?.end||iso(addDays(t,4));
+  $('rRate').value=r?.rate??c0.rate;$('rExtras').value=r?.extras??0;$('rPlan').value=r?.plan??c0.plan;$('rStatus').value=r?.status||'planned';
+  $('rKind').value=r?.kind||'Standard';$('rMiles').value=r?.miles||'';$('rNotes').value=r?.notes||'';
+  rentPreview();$('rentDlg').showModal();
+}
+function rentPreview(){const k=rentCalc({start:$('rStart').value,end:$('rEnd').value,rate:num('rRate'),extras:num('rExtras'),plan:+$('rPlan').value,status:$('rStatus').value});
+  const bad=$('rEnd').value<$('rStart').value;
+  $('rCalc').innerHTML=bad?'⚠️ The return date is before the start date.':`${k.days} day${k.days>1?'s':''} · trip charges ${money(k.gross)} · <b>you earn ${money(k.earn)}</b> on the ${$('rPlan').value}% plan`}
+['rStart','rEnd','rRate','rExtras','rPlan','rStatus'].forEach(id=>$(id).addEventListener('input',rentPreview));
+$('rCar').addEventListener('change',()=>{const c=S.fleet.find(x=>x.id===$('rCar').value);if(c&&!rEditing){$('rRate').value=c.rate;$('rPlan').value=c.plan;rentPreview()}});
+$('addRentBtn').onclick=()=>openRental(null);
+$('rentForm').addEventListener('submit',e=>{
+  if(e.submitter&&e.submitter.value!=='save')return;
+  if($('rEnd').value<$('rStart').value){e.preventDefault();toast('The return date must be on or after the start date');return}
+  const old=S.rentals.find(x=>x.id===rEditing);
+  const r={id:rEditing||('r'+Date.now()),sample:old?.sample,carId:$('rCar').value,carName:carName($('rCar').value),guest:$('rGuest').value.trim(),start:$('rStart').value,end:$('rEnd').value,rate:num('rRate'),extras:num('rExtras'),plan:+$('rPlan').value,status:$('rStatus').value,kind:$('rKind').value,miles:$('rMiles').value,notes:$('rNotes').value.trim()};
+  const clash=S.rentals.find(x=>x.id!==r.id&&x.carId===r.carId&&x.status!=='cancelled'&&r.status!=='cancelled'&&r.start<x.end&&x.start<r.end);
+  if(old){Object.assign(old,r);logAct(`Rental updated: ${r.carName} · ${r.guest||'guest'} (${STATUS[r.status][0]})`)}else{S.rentals.push(r);logAct(`Rental added: ${r.carName} · ${r.guest||'guest'} · ${fmtDate(r.start)} to ${fmtDate(r.end)}`)}
+  save();renderAll();toast(clash?'Saved, but it overlaps another booking for this car':'Rental saved');
+});
+$('rentTable').addEventListener('click',e=>{
+  const a=e.target.dataset.adv,ed=e.target.dataset.redit,dl=e.target.dataset.rdel;
+  if(a){const r=S.rentals.find(x=>x.id===a);r.status=NEXT[r.status][0];logAct(`${rentCar(r)} · ${r.guest||'guest'}: trip ${r.status==='active'?'started':'completed'}`);save();renderAll();toast('Trip '+(r.status==='active'?'started':'completed'))}
+  if(ed) openRental(S.rentals.find(x=>x.id===ed));
+  if(dl){const r=S.rentals.find(x=>x.id===dl);if(!confirm('Delete this rental record?'))return;S.rentals=S.rentals.filter(x=>x.id!==dl);logAct(`Rental deleted: ${rentCar(r)} · ${r.guest||'guest'}`);save();renderAll()}
+});
+$('addExpBtn').onclick=()=>{$('xCar').innerHTML='<option value="">General (not tied to one car)</option>'+carOpts('');$('xDate').value=iso(today());$('xAmt').value='';$('xNote').value='';$('expDlg').showModal()};
+$('expForm').addEventListener('submit',e=>{if(e.submitter&&e.submitter.value!=='save')return;
+  const x={id:'x'+Date.now(),carId:$('xCar').value,date:$('xDate').value,cat:$('xCat').value,amt:num('xAmt'),note:$('xNote').value.trim()};
+  S.expenses.push(x);logAct(`Expense logged: ${x.cat} ${money(x.amt,2)}${x.carId?' · '+carName(x.carId):''}`);save();renderAll();toast('Expense saved')});
+$('expTable').addEventListener('click',e=>{const id=e.target.dataset.xdel;if(!id||!confirm('Delete this expense?'))return;S.expenses=S.expenses.filter(x=>x.id!==id);logAct('Expense deleted.');save();renderAll()});
+
+/* ================= REPORTS ================= */
+function setPeriod(p){const t=today(),y=t.getFullYear(),m=t.getMonth();let f,to;
+  if(p==='this'){f=new Date(y,m,1);to=new Date(y,m+1,0)}
+  else if(p==='last'){f=new Date(y,m-1,1);to=new Date(y,m,0)}
+  else if(p==='qtr'){const q=Math.floor(m/3)*3;f=new Date(y,q,1);to=new Date(y,q+3,0)}
+  else if(p==='ytd'){f=new Date(y,0,1);to=t}
+  else{const all=S.rentals.map(r=>r.start).concat(S.expenses.map(x=>x.date)).sort();f=all.length?pd(all[0]):new Date(y,0,1);to=pd([iso(t)].concat(S.rentals.map(r=>r.end)).sort().pop())}
+  $('rFrom').value=iso(f);$('rTo').value=iso(to);renderReportPreview()}
+document.querySelectorAll('[data-period]').forEach(b=>b.onclick=()=>setPeriod(b.dataset.period));
+['rFrom','rTo'].forEach(id=>$(id).addEventListener('input',renderReportPreview));
+function renderReportPreview(){
+  const P=periodStats($('rFrom').value,$('rTo').value);
+  $('rPreview').innerHTML=[['Rentals',P.live.length],['Booked days',P.days],['Your earnings',money(P.earn)],['Expenses',money(P.exp)],['Net',money(P.net)],['Utilization',Math.round(P.util*100)+'%']]
+    .map(([l,v])=>`<div class="kpi"><div class="label">${l}</div><div class="value" style="font-size:22px">${v}</div></div>`).join('');
+}
+const pdfSafe=s=>String(s??'').replace(/[−]/g,'-').replace(/→/g,'to').replace(/★/g,' stars').replace(/[^\x00-\xFF–—‘’“”•…]/g,'').trim();
+function bismillahImage(){
+  try{const c=document.createElement('canvas');c.width=1200;c.height=150;const x=c.getContext('2d');
+    x.fillStyle='#0e3b2e';x.textAlign='center';x.textBaseline='middle';x.direction='rtl';
+    x.font='76px "Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic","Geeza Pro","Arabic Typesetting","Noto Sans Arabic",serif';
+    x.fillText('بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ',600,78);return c.toDataURL('image/png')}catch(e){return null}
+}
+function buildReport(){
+  if(!window.jspdf){$('rMsg').textContent='The PDF library did not load. Check that the lib folder was uploaded with index.html.';return}
+  const from=$('rFrom').value,to=$('rTo').value;if(!from||!to||to<from){toast('Choose a valid period');return}
+  const type=$('rType').value;
+  const want=s=>type==='full'||({monthly:['summary','fleet','rentals','expenses'],rentals:['summary','rentals'],expenses:['summary','expenses'],fleet:['summary','fleet'],pricing:['pricing'],growth:['growth']}[type]||[]).includes(s);
+  const titles={full:'Full Business Report',monthly:'Performance Report',rentals:'Rental Activity Report',expenses:'Expense Report',fleet:'Fleet and Profit Report',pricing:'Pricing Guide Report',growth:'Growth Plan Report'};
+  const {jsPDF}=window.jspdf;const doc=new jsPDF({unit:'pt',format:'letter'});
+  const W=doc.internal.pageSize.getWidth(),H=doc.internal.pageSize.getHeight(),M=44;
+  const NAVY=[14,59,46],ORANGE=[176,138,23],GOLD=[201,162,39],GREY=[95,107,99];
+  const biz=pdfSafe(S.settings.name||'FleetPilot');
+  // Opening: Bismillah
+  const img=bismillahImage();
+  if(img) doc.addImage(img,'PNG',(W-300)/2,30,300,37.5);
+  doc.setFont('helvetica','italic');doc.setFontSize(9);doc.setTextColor(...GREY);
+  doc.text('Bismillah ir-Rahman ir-Rahim  -  In the name of Allah, the Most Gracious, the Most Merciful',W/2,img?80:44,{align:'center'});
+  doc.setFillColor(...NAVY);doc.rect(M,90,W-2*M,3,'F');doc.setFillColor(...GOLD);doc.rect(M,93,W-2*M,1.5,'F');
+  doc.setFont('times','bold');doc.setFontSize(26);doc.setTextColor(...NAVY);doc.text(biz,M,124);
+  doc.setFont('helvetica','bold');doc.setFontSize(13);doc.setTextColor(...ORANGE);doc.text(titles[type].toUpperCase(),M,143,{charSpace:.6});
+  doc.setFont('helvetica','normal');doc.setFontSize(10);doc.setTextColor(...GREY);
+  const periodLine=['pricing','growth'].includes(type)?'':'Period: '+fmtDate(from)+' to '+fmtDate(to)+'   |   ';
+  doc.text(pdfSafe(periodLine+'Generated '+new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+(S.settings.city?'   |   '+S.settings.city:'')),M,158);
+  let y=172;
+  const note=pdfSafe($('rNote').value);
+  if(note){doc.setFontSize(10);doc.setTextColor(...NAVY);const lines=doc.splitTextToSize(note,W-2*M);doc.text(lines,M,y+4);y+=lines.length*13+6}
+  const head=(t,sub)=>{if(y>H-140){doc.addPage();y=56}y+=18;doc.setFillColor(...GOLD);doc.rect(M,y-10,3,13,'F');doc.setFont('times','bold');doc.setFontSize(15);doc.setTextColor(...NAVY);doc.text(t,M+9,y);
+    if(sub){doc.setFont('helvetica','normal');doc.setFontSize(9);doc.setTextColor(...GREY);const l=doc.splitTextToSize(pdfSafe(sub),W-2*M);doc.text(l,M,y+13);y+=l.length*11}y+=8};
+  const table=(h,body,opts={})=>{doc.autoTable(Object.assign({startY:y,head:[h.map(pdfSafe)],body:body.map(r=>r.map(pdfSafe)),margin:{left:M,right:M,bottom:50},theme:'striped',
+      styles:{fontSize:8.5,cellPadding:4,textColor:NAVY},headStyles:{fillColor:NAVY,textColor:255,fontStyle:'bold'},alternateRowStyles:{fillColor:[250,245,232]}},opts));y=doc.lastAutoTable.finalY+8};
+  const right=n=>{const o={};n.forEach(i=>o[i]={halign:'right'});return o};
+  const P=periodStats(from,to);
+
+  if(want('summary')){
+    head('Summary','Rentals count in the period when their start date falls within it. Earnings are after the Turo host share.');
+    const fleetNet=S.fleet.reduce((a,c)=>a+carCalc(c).net,0);
+    table(['Measure','Value'],[
+      ['Cars in fleet',String(S.fleet.length)],['Rentals (not cancelled)',String(P.live.length)],['Cancelled rentals',String(P.cancelled)],
+      ['Booked days',String(P.days)],['Fleet utilization',Math.round(P.util*100)+'%'],['Trip charges',money(P.gross,2)],
+      ['Your earnings',money(P.earn,2)],['Expenses logged',money(P.exp,2)],['Net (earnings minus logged expenses)',money(P.net,2)],
+      ['Expected monthly net from fleet setup',money(fleetNet,2)]],{columnStyles:{1:{halign:'right',fontStyle:'bold'}}});
+  }
+  if(want('fleet')){
+    head('Fleet performance','"Expected" uses each car\'s monthly setup in the Fleet tab. "In period" uses the rental log.');
+    table(['Car','Plan','Rate/day','Exp. net / mo','Rentals','Days','Earned in period','Expenses','Net in period'],
+      S.fleet.map(c=>{const k=carCalc(c),rs=P.live.filter(r=>r.carId===c.id),e=rs.reduce((a,r)=>a+rentCalc(r).earn,0),x=P.xs.filter(z=>z.carId===c.id).reduce((a,z)=>a+(+z.amt||0),0);
+        return [c.name,c.plan+'%',money(c.rate),money(k.net),String(rs.length),String(rs.reduce((a,r)=>a+rentCalc(r).days,0)),money(e,2),money(x,2),money(e-x,2)]}),
+      {columnStyles:right([2,3,4,5,6,7,8])});
+  }
+  if(want('rentals')){
+    head('Rental activity',P.rs.length?null:'No rentals in this period.');
+    if(P.rs.length) table(['Start','Return','Car','Guest','Type','Days','Charges','You earn','Status'],
+      P.rs.slice().sort((a,b)=>a.start<b.start?-1:1).map(r=>{const k=rentCalc(r);return [fmtDate(r.start),fmtDate(r.end),rentCar(r),r.guest||'-',r.kind||'',String(k.days),money(k.gross,2),money(k.earn,2),STATUS[r.status][0]]}),
+      {columnStyles:right([5,6,7])});
+  }
+  if(want('expenses')){
+    head('Expenses',P.xs.length?null:'No expenses logged in this period.');
+    if(P.xs.length){
+      const cats={};P.xs.forEach(x=>cats[x.cat]=(cats[x.cat]||0)+(+x.amt||0));
+      table(['Category','Total','Share'],Object.entries(cats).sort((a,b)=>b[1]-a[1]).map(([c,v])=>[c,money(v,2),Math.round(v/P.exp*100)+'%']),{columnStyles:right([1,2])});
+      table(['Date','Car','Category','Note','Amount'],P.xs.slice().sort((a,b)=>a.date<b.date?-1:1).map(x=>[fmtDate(x.date),x.carId?(carName(x.carId)||'Removed car'):'General',x.cat,x.note||'',money(+x.amt,2)]),{columnStyles:right([4])});
+    }
+  }
+  if(want('pricing')){
+    const r=suggestedRate();
+    head('Pricing guide',`Based on: ${SEGMENTS[$('pSeg').value].label}, value ${money(num('pValue'))}, model year ${num('pAge')}. Target ${money(r.base)}/day (floor ${money(r.low)}, ceiling ${money(r.high)}).`);
+    const rows=[...document.querySelectorAll('#ladder tbody tr')].map(tr=>[...tr.children].map(td=>td.textContent));
+    table(['Situation','Daily price','Trip total','Rule'],rows,{columnStyles:right([1,2])});
+    table(MONTHS,[S.seasons.map(v=>'x'+v),S.seasons.map(v=>money(r.base*v))],{styles:{fontSize:8,halign:'center',cellPadding:3,textColor:NAVY}});
+    const plans=[...document.querySelectorAll('#planTable tbody tr')].map(tr=>[...tr.children].map(td=>td.textContent.replace('Best',' (best)')));
+    head('Earnings plan comparison',`Monthly trip revenue ${money(num('ePrice'))}, ${num('eInc')} damage incident(s) per year.`);
+    table(['Plan','You keep / yr','Damage costs','Net / yr'],plans,{columnStyles:right([1,2,3])});
+  }
+  if(want('growth')){
+    const g=simulate(),last=g.log[g.log.length-1];
+    head('Growth plan',`Starting with ${num('gCars')} cars at ${money(num('gNet'))} net per car per month, reinvesting ${num('gReinvest')}% of profit, ${money(num('gCost'))} cash per new car, target ${g.target} cars.`);
+    table(['Measure','Value'],[['Fleet at month '+g.months,last.total+' cars ('+last.owned+' owned, '+last.co+' co-hosted)'],['Target reached',g.hit?'Month '+g.hit:'Not within plan'],['Monthly profit at end',money(last.profit)],['Total owner pay',money(g.draws)]],{columnStyles:{1:{halign:'right',fontStyle:'bold'}}});
+    if(g.buys.length) table(['Month','Event','Fleet after','Cash left'],g.buys.map((b,i)=>['Month '+b.m,b.type,String(num('gCars')+i+1),money(b.cash)]),{columnStyles:right([2,3])});
+    let done=0,tot=0;const ph=ROADMAP.map((p,pi)=>{const d=p.items.filter((_,ii)=>S.checks[pi+'-'+ii]).length;done+=d;tot+=p.items.length;return [p.t,d+' of '+p.items.length]});
+    table(['Roadmap phase','Completed'],ph,{columnStyles:right([1])});
+  }
+  // footer on every page
+  const pages=doc.getNumberOfPages();
+  for(let i=1;i<=pages;i++){doc.setPage(i);doc.setDrawColor(...GOLD);doc.setLineWidth(1);doc.line(M,H-36,W-M,H-36);
+    doc.setFont('helvetica','normal');doc.setFontSize(8);doc.setTextColor(...GREY);
+    doc.text((biz==='FleetPilot'?'':biz+'  |  ')+'FleetPilot  |  Creed-to-Commerce\u2122  |  Developed by Zaid Adib Ansari',M,H-22);
+    doc.text('Page '+i+' of '+pages,W-M,H-22,{align:'right'})}
+  const fname=(biz.replace(/[^a-z0-9]+/gi,'-')+'-'+titles[type].replace(/[^a-z0-9]+/gi,'-')+'-'+from+'-to-'+to).replace(/-+/g,'-')+'.pdf';
+  doc.save(fname);logAct('PDF report created: '+titles[type]);save();renderRentals();
+  $('rMsg').textContent='Downloaded '+fname;
+}
+$('rGo').onclick=async()=>{try{await document.fonts.load('76px "Amiri"','بسم')}catch(e){}buildReport()};
+
+/* ================= INIT ================= */
+function renderAll(){renderBrand();renderDashboard();renderFleet();renderRentals();renderPricing();renderDeal();renderGrowth();renderRoadmap();renderListCheck();renderPromoCars();renderSettings();renderSampleInfo();if($('rFrom').value)renderReportPreview()}
+load();
+$('pSeg').innerHTML=segOptions('midsize');$('dSeg').innerHTML=segOptions('economy');
+renderAll();genPromo();setPeriod('this');
+const h=location.hash.slice(1);if(h){const b=document.querySelector(`nav.tabs button[data-view="${h}"]`);if(b)b.click()}
+</script>
+</body>
+</html>
